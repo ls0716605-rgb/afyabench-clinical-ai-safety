@@ -19,8 +19,8 @@ AfyaBench is an **evaluation platform**, not a diagnostic chatbot or clinical de
 
 ## Try the prototype
 
-**Live demo:** `ADD YOUR STREAMLIT COMMUNITY CLOUD URL HERE`  
-**GitHub repository:** `ADD YOUR REPOSITORY URL HERE`
+**Live demo:** `Not yet deployed. Follow the local setup instructions below.`  
+**GitHub repository:** `https://github.com/ls0716605-rgb/afyabench-clinical-ai-safety`
 
 If no live demo has been deployed, run it locally:
 
@@ -164,5 +164,5 @@ No open-source licence has been selected for this prototype yet. Unless a licenc
 
 **Project:** AfyaBench  
 **Challenge track:** Aga Khan University — Health  
-**Team:** `ADD TEAM NAME / MEMBER NAMES`  
-**Contact:** `ADD TEAM EMAIL`
+**Team:** `TARODA`  
+**Contact:** `https://github.com/ls0716605-rgb/afyabench-clinical-ai-safety/issues`
