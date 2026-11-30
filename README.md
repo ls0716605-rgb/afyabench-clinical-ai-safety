@@ -19,8 +19,8 @@ AfyaBench is an **evaluation platform**, not a diagnostic chatbot or clinical de
 
 ## Try the prototype
 
-**Live demo:** `Not yet deployed. Follow the local setup instructions below.`  
-**GitHub repository:** `https://github.com/ls0716605-rgb/afyabench-clinical-ai-safety`
+**Live demo:** [Launch AfyaBench](https://afyabench-clinical-ai-safety-jcdffv2fqyjj3cmfyu2bcv.streamlit.app/)
+**GitHub repository:** [View source code](https://github.com/ls0716605-rgb/afyabench-clinical-ai-safety)
 
 If no live demo has been deployed, run it locally:
 
