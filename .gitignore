@@ -1,0 +1,36 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Private evaluation captures and reviewer records
+data/raw_responses/
+data/review_reports/
+data/private/
+*.log
+
+# Streamlit cache
+.streamlit/cache/
+
+# Local generated response, evaluation and review exports
+raw_PPH_*.json
+preliminary_review_*.json
+afyabench_*_evaluation.json
+afyabench_comparison_*.json
+demo_model_*.json

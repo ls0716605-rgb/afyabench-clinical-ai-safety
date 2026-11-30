@@ -1,0 +1,3 @@
+AfyaBench v0.4.1 judge-ready source package.
+Extract this folder, then read README.md first.
+Do not upload .venv, secrets, raw patient data, or confidential reviewer data.
