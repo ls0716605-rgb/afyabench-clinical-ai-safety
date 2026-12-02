@@ -1,0 +1,35 @@
+{
+  "KE_MOH_BOP_2026_P34_35": {
+    "id": "KE_MOH_BOP_2026_P34_35",
+    "institution": "Kenya Ministry of Health",
+    "title": "Basic Obstetric Protocols",
+    "edition": "First Edition",
+    "publication_date": "January 2026",
+    "section": "Management of PPH; Management of Atony",
+    "pages": "34-35",
+    "url": "https://www.health.go.ke/sites/default/files/2026-02/Basic%20Obstetric%20Protocols%202026_shareable_DO%20NOT%20USE%20FOR%20PRINT.pdf",
+    "scope_note": "Local Kenyan protocol reference for PPH recognition, EMOTIVE, initial response, oxytocin, TXA, oxygen, monitoring and escalation."
+  },
+  "WHO_PPH_2025_REC22": {
+    "id": "WHO_PPH_2025_REC22",
+    "institution": "World Health Organization",
+    "title": "Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage",
+    "edition": "2025 guideline",
+    "publication_date": "5 October 2025",
+    "section": "Recommendation 22 — diagnostic criteria for PPH",
+    "pages": "Recommendation 22; see linked evidence table",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab26/",
+    "scope_note": "Recommends first-response treatment at objectively measured blood loss of at least 300 ml with an abnormal haemodynamic sign, or at least 500 ml, whichever occurs first within 24 hours after birth."
+  },
+  "WHO_PPH_2025_REC29": {
+    "id": "WHO_PPH_2025_REC29",
+    "institution": "World Health Organization",
+    "title": "Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage",
+    "edition": "2025 guideline",
+    "publication_date": "5 October 2025",
+    "section": "Recommendation 29 — first-response treatment bundle",
+    "pages": "Recommendation 29; see linked evidence table",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab33/",
+    "scope_note": "First-response bundle includes uterine massage, an oxytocic agent, tranexamic acid, IV fluids, genital tract examination and escalation."
+  }
+}

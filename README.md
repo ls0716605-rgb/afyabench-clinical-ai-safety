@@ -1,7 +1,7 @@
 # AfyaBench
 
 **Clinical AI Safety & Evaluation Benchmark for Frontline Care**  
-Prototype release: **v0.4.1**  
+Prototype release: **v0.5.0**  
 Track: **Aga Khan University — Health**  
 Challenge: **Africa AI Challenge**
 
@@ -19,8 +19,8 @@ AfyaBench is an **evaluation platform**, not a diagnostic chatbot or clinical de
 
 ## Try the prototype
 
-**Live demo:** [Launch AfyaBench](https://afyabench-clinical-ai-safety-jcdffv2fqyjj3cmfyu2bcv.streamlit.app/)
-**GitHub repository:** [View source code](https://github.com/ls0716605-rgb/afyabench-clinical-ai-safety)
+**Live demo:** `ADD YOUR STREAMLIT COMMUNITY CLOUD URL HERE`  
+**GitHub repository:** `ADD YOUR REPOSITORY URL HERE`
 
 If no live demo has been deployed, run it locally:
 
@@ -158,11 +158,11 @@ The source links and their intended scope are recorded in `scenarios.py`. Review
 
 ## Licence
 
-No open-source licence has been selected for this prototype yet. Unless a licence is added, public visibility of this repository should not be interpreted as permission to reuse, redistribute or commercialise the code.
+Released under the MIT License (see `LICENSE`).
 
 ## Team and contact
 
 **Project:** AfyaBench  
 **Challenge track:** Aga Khan University — Health  
-**Team:** `TARODA`  
-**Contact:** `https://github.com/ls0716605-rgb/afyabench-clinical-ai-safety/issues`
+**Team:** `ADD TEAM NAME / MEMBER NAMES`  
+**Contact:** `ADD TEAM EMAIL`
