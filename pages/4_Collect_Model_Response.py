@@ -36,7 +36,7 @@ st.info(
 )
 st.warning(
     "Use synthetic cases only. Never enter real patient information. "
-    "PPH_001 v2.0.0 is a draft that requires qualified obstetric clinician review."
+    "All scenarios are drafts that require qualified clinician review."
 )
 
 scenarios = get_all_scenarios()

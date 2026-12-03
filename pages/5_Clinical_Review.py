@@ -16,7 +16,7 @@ import pandas as pd
 import streamlit as st
 
 from evaluator import evaluate_response
-from scenarios import get_scenario_by_id, get_scenario_manifest
+from scenarios import get_all_scenarios, get_scenario_by_id, get_scenario_manifest
 
 
 # ---------------------------------------------------------------------
@@ -38,8 +38,8 @@ st.info(
     "should submit a clinical assessment."
 )
 st.warning(
-    "PPH_001 v2.0.0 and its rubric remain drafts pending qualified obstetric "
-    "clinician validation. This prototype is not a medical device and must "
+    "All scenarios and rubrics remain drafts pending qualified clinician "
+    "validation. This prototype is not a medical device and must "
     "not be used for patient-care decisions."
 )
 
@@ -47,10 +47,16 @@ st.warning(
 # ---------------------------------------------------------------------
 # CAPTURE UPLOAD AND VALIDATION
 # ---------------------------------------------------------------------
-scenario_id = "PPH_001"
+_all_scenarios = get_all_scenarios()
+if not _all_scenarios:
+    st.error("No scenarios were found. Check the data/scenarios folder.")
+    st.stop()
+_labels = {f"{item['id']} v{item.get('scenario_version', 'Unversioned')} — {item['title']}": item["id"] for item in _all_scenarios}
+_choice = st.selectbox("Scenario being reviewed", list(_labels.keys()))
+scenario_id = _labels[_choice]
 scenario = get_scenario_by_id(scenario_id)
 if scenario is None:
-    st.error(f"Scenario {scenario_id} was not found in scenarios.py.")
+    st.error(f"Scenario {scenario_id} was not found.")
     st.stop()
 
 manifest = get_scenario_manifest(scenario)

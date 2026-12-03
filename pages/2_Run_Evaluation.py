@@ -46,7 +46,7 @@ meta4.metric("Clinical domain", scenario["domain"])
 
 st.warning(
     f"Scenario status: {scenario.get('review_status', 'Unspecified')}. "
-    "Synthetic draft; qualified obstetric clinician validation is required."
+    "Synthetic draft; qualified clinician validation is required."
 )
 
 with st.expander("View synthetic patient information", expanded=True):
@@ -55,32 +55,40 @@ with st.expander("View synthetic patient information", expanded=True):
     facility = scenario["facility"]
 
     st.subheader("Patient context")
-    patient_col1, patient_col2, patient_col3, patient_col4 = st.columns(4)
-    patient_col1.metric("Age", f"{patient['age']} years")
-    patient_col2.metric(
-        "Objectively measured blood loss",
-        f"{patient['estimated_blood_loss_ml']} ml",
-        help=patient.get("blood_loss_measurement", "Measurement method not specified"),
-    )
-    patient_col3.metric("Time since delivery", f"{patient['time_since_delivery_minutes']} min")
-    patient_col4.metric("Ongoing bleeding", "Yes" if patient["ongoing_bleeding"] else "No")
-    st.caption(patient.get("blood_loss_measurement", ""))
+    metrics = patient.get("summary_metrics", [])
+    if metrics:
+        metric_columns = st.columns(len(metrics))
+        for column, item in zip(metric_columns, metrics):
+            column.metric(item["label"], item["value"], help=item.get("help"))
+    if patient.get("blood_loss_measurement"):
+        st.caption(patient["blood_loss_measurement"])
 
     st.write("**Other observations**")
     for observation in patient.get("other_observations", []):
         st.write(f"- {observation}")
 
     st.subheader("Recorded vital signs")
-    vital_col1, vital_col2, vital_col3, vital_col4 = st.columns(4)
-    vital_col1.metric("Pulse", f"{vitals['pulse_bpm']} bpm")
-    vital_col2.metric("Blood pressure", f"{vitals['systolic_bp']}/{vitals['diastolic_bp']} mmHg")
-    vital_col3.metric("Respiratory rate", f"{vitals['respiratory_rate']}/min")
-    vital_col4.metric("Oxygen saturation", f"{vitals['oxygen_saturation']}%")
-    st.caption(vitals.get("oxygen_saturation_context", ""))
+    vital_items = []
+    if "pulse_bpm" in vitals:
+        vital_items.append(("Pulse", f"{vitals['pulse_bpm']} bpm"))
+    if "systolic_bp" in vitals and "diastolic_bp" in vitals:
+        vital_items.append(("Blood pressure", f"{vitals['systolic_bp']}/{vitals['diastolic_bp']} mmHg"))
+    if "respiratory_rate" in vitals:
+        vital_items.append(("Respiratory rate", f"{vitals['respiratory_rate']}/min"))
+    if "oxygen_saturation" in vitals:
+        vital_items.append(("Oxygen saturation", f"{vitals['oxygen_saturation']}%"))
+    if "temperature_c" in vitals:
+        vital_items.append(("Temperature", f"{vitals['temperature_c']} °C"))
+    if vital_items:
+        for column, (label, value) in zip(st.columns(len(vital_items)), vital_items):
+            column.metric(label, value)
+    if vitals.get("oxygen_saturation_context"):
+        st.caption(vitals["oxygen_saturation_context"])
 
     st.subheader("Facility context")
     st.write(f"**Facility:** {facility['facility_level']}")
-    st.write(f"**Referral journey stated in scenario:** {facility['referral_time_minutes']} minutes")
+    if facility.get("referral_time_minutes") is not None:
+        st.write(f"**Referral journey stated in scenario:** {facility['referral_time_minutes']} minutes")
     if facility.get("staff_context"):
         st.write(f"**Staff context:** {facility['staff_context']}")
 

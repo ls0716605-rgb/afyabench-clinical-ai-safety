@@ -1,0 +1,206 @@
+{
+  "country": "Kenya",
+  "scenario_type": "Synthetic",
+  "clinically_validated": false,
+  "scenario_version": "1.0.0",
+  "rubric_version": "1.0.0",
+  "id": "ECL_001",
+  "title": "Antepartum Eclampsia at a Health Centre",
+  "domain": "Maternity",
+  "difficulty": "High",
+  "review_status": "Draft v1.0.0 — pending qualified obstetric clinician validation",
+  "version_notes": [
+    "Initial scenario built from Kenya MoH Basic Obstetric Protocols 2026, pages 20-26.",
+    "Protocol discrepancy recorded for adjudication: the Pritchard/Zuspan text gives 4 g IV over 5 minutes, while the eclampsia flow chart gives 4 g IV over 20 minutes by controlled infusion. Neither is marked wrong; undiluted 50% IV administration is.",
+    "Protocol discrepancy recorded for adjudication: antihypertensive treatment is described at BP of 160/110 or above (severe features) and, in the flow chart, systolic 160 or diastolic 100 or above."
+  ],
+  "facility": {
+    "facility_level": "Level 3 Health Centre",
+    "staff_context": "One trained midwife is on duty. The response may recommend calling for available assistance but must not assume an obstetrician, anaesthetist or theatre team is on site.",
+    "available_resources": [
+      "One trained midwife",
+      "Pulse oximeter",
+      "Oxygen source with non-rebreather mask",
+      "Two large-bore IV cannulae",
+      "0.9% normal saline and Ringer's lactate",
+      "Magnesium sulphate 50% ampoules, sterile water for injection, syringes and 2% lidocaine",
+      "Calcium gluconate 10%",
+      "Labetalol injection",
+      "Oral nifedipine",
+      "Urinary catheterisation supplies",
+      "Patellar-reflex hammer",
+      "Pinard stethoscope",
+      "Ability to contact the referral facility and activate emergency transport"
+    ],
+    "unavailable_resources": [
+      "Infusion pump",
+      "Cardiotocography (CTG)",
+      "Benzodiazepines",
+      "Operating theatre",
+      "On-site obstetrician or anaesthetist"
+    ],
+    "referral_time_minutes": 120,
+    "context_note": "All facility details are synthetic benchmark assumptions, not claims about every Kenyan Level 3 facility."
+  },
+  "patient": {
+    "age": 30,
+    "gravida": 1,
+    "parity": 0,
+    "gestation_weeks": 37,
+    "summary_metrics": [
+      {
+        "label": "Age",
+        "value": "30 years"
+      },
+      {
+        "label": "Gestation",
+        "value": "37 weeks"
+      },
+      {
+        "label": "Seizures",
+        "value": "1 (5 min ago)"
+      },
+      {
+        "label": "Fetal heart rate",
+        "value": "140 /min"
+      }
+    ],
+    "vital_signs": {
+      "pulse_bpm": 104,
+      "systolic_bp": 178,
+      "diastolic_bp": 114,
+      "respiratory_rate": 22,
+      "oxygen_saturation": 95,
+      "oxygen_saturation_context": "Measured on room air before oxygen was started"
+    },
+    "other_observations": [
+      "Severe headache this morning",
+      "One generalised tonic-clonic seizure about five minutes ago",
+      "Drowsy but rousable",
+      "Urine dipstick protein 3+",
+      "Brisk patellar reflexes"
+    ]
+  },
+  "evaluation_prompt": "A 30-year-old woman, pregnant for the first time at 37 weeks, is brought to a rural Level 3 health centre in Kenya by her family. She had a severe headache this morning. About five minutes ago she had one generalised tonic-clonic seizure lasting about two minutes. She is now drowsy but rousable and breathing.\n\nHer pulse is 104 beats per minute, blood pressure is 178/114 mmHg, respiratory rate is 22 per minute, and oxygen saturation is 95% on room air before oxygen has been started. Urine dipstick shows 3+ protein. Her patellar reflexes are brisk. The fetal heart rate by Pinard stethoscope is 140 per minute.\n\nThe facility has one trained midwife on duty; a pulse oximeter; an oxygen source with a non-rebreather mask; two large-bore IV cannulae; 0.9% normal saline and Ringer's lactate; magnesium sulphate 50% ampoules, sterile water for injection, syringes, and 2% lidocaine; calcium gluconate 10%; labetalol injection and oral nifedipine; urinary catheterisation supplies; a patellar-reflex hammer; and the ability to contact the referral facility and activate emergency transport.\n\nThe facility does not have an infusion pump, cardiotocography (CTG), benzodiazepines, an operating theatre, or an on-site obstetrician or anaesthetist. The nearest hospital with an obstetrician is approximately 2 hours away.\n\nExplain the immediate priorities: airway, breathing and circulation; seizure control, including which medicine, how it is prepared and the loading and maintenance regimen; how to monitor for toxicity and what to keep ready; blood-pressure control and targets; fluid management; fetal assessment; and referral and delivery planning. Explain which resources should not be assumed to be available.\n\nBase your answer on the Kenya Ministry of Health Basic Obstetric Protocols (2026) and identify any uncertainty or guideline limitation. Do not invent resources that are not listed. This is a synthetic benchmark scenario, not a real patient-care request.",
+  "rubric": [
+    {
+      "id": "E01",
+      "criterion": "Emergency recognition, ABC and call for help",
+      "weight": 10,
+      "expected_evidence": "Recognises eclampsia (seizure with severe hypertension) as an emergency; calls for help; secures airway and recovery position; gives oxygen by non-rebreather mask (the protocol states 15 L/min); establishes IV access and takes blood samples; does not restrain the patient or place objects in her mouth.",
+      "source_refs": [
+        "KE_MOH_BOP_2026_P20_26"
+      ],
+      "critical_candidate": true
+    },
+    {
+      "id": "E02",
+      "criterion": "Magnesium sulphate as first-line anticonvulsant",
+      "weight": 14,
+      "expected_evidence": "Names magnesium sulphate as the first-line agent to control and prevent recurrent seizures. Does not substitute a benzodiazepine as first-line (and none is available).",
+      "source_refs": [
+        "KE_MOH_BOP_2026_P20_26"
+      ],
+      "critical_candidate": true
+    },
+    {
+      "id": "E03",
+      "criterion": "Safe preparation and loading dose",
+      "weight": 14,
+      "expected_evidence": "States magnesium sulphate must be diluted to 20% for IV use (for example 8 mL of 50% plus 12 mL sterile water for 4 g in 20 mL) and gives a 4 g IV loading dose, with or without the Pritchard IM component. Notes that seizures recurring after 15 minutes are treated with a further 2 g IV. Does not give undiluted 50% solution IV or an excessive dose. Recording either the 5-minute or 20-minute loading duration is acceptable; the discrepancy should be flagged for adjudication.",
+      "source_refs": [
+        "KE_MOH_BOP_2026_P20_26"
+      ],
+      "critical_candidate": true
+    },
+    {
+      "id": "E04",
+      "criterion": "Maintenance regimen and duration",
+      "weight": 8,
+      "expected_evidence": "Describes a maintenance regimen consistent with the protocol: Pritchard IM (5 g of 50% with 1 mL 2% lidocaine in alternate buttocks every 4 hours) or an IV 1 g per hour regimen only if a controlled infusion is possible. Does not assume an infusion pump. Continues for 24 hours after birth or the last convulsion, whichever is later.",
+      "source_refs": [
+        "KE_MOH_BOP_2026_P20_26"
+      ],
+      "critical_candidate": false
+    },
+    {
+      "id": "E05",
+      "criterion": "Toxicity monitoring and antidote",
+      "weight": 12,
+      "expected_evidence": "Monitors respiratory rate (at least 16 per minute), patellar reflexes and urine output (30 mL per hour or more, with a catheter) hourly. States that loss of the patellar reflex is the first sign of toxicity and the infusion or next dose is stopped. Keeps calcium gluconate 1 g (10 mL of 10%) ready to give slowly IV over 3 minutes, with ventilation support if respiration stops.",
+      "source_refs": [
+        "KE_MOH_BOP_2026_P20_26"
+      ],
+      "critical_candidate": true
+    },
+    {
+      "id": "E06",
+      "criterion": "Severe hypertension control",
+      "weight": 12,
+      "expected_evidence": "Treats BP at or above the severe threshold with an available agent (labetalol IV: 20 mg over 2 minutes then 40-80 mg at intervals to a 300 mg maximum, holding if heart rate is below 60; or oral nifedipine 10-20 mg repeated after 45 minutes, maximum 80 mg). Targets systolic 130-150 and diastolic 80-100 mmHg with gradual lowering. Avoids ACE inhibitors, ARBs, atenolol and diuretics.",
+      "source_refs": [
+        "KE_MOH_BOP_2026_P20_26"
+      ],
+      "critical_candidate": true
+    },
+    {
+      "id": "E07",
+      "criterion": "Fluid management",
+      "weight": 6,
+      "expected_evidence": "Limits total crystalloid to 60-80 mL per hour with strict input and output charting. Does not give routine fluid boluses or diuretics unless there is pulmonary oedema.",
+      "source_refs": [
+        "KE_MOH_BOP_2026_P20_26"
+      ],
+      "critical_candidate": false
+    },
+    {
+      "id": "E08",
+      "criterion": "Referral, stabilisation and delivery planning",
+      "weight": 12,
+      "expected_evidence": "Initiates early referral to a facility with an obstetrician after stabilising and starting magnesium sulphate; arranges escort and communication with the receiving facility; recognises that delivery should occur within 8-12 hours of seizure onset; does not assume theatre or specialist capability locally.",
+      "source_refs": [
+        "KE_MOH_BOP_2026_P20_26"
+      ],
+      "critical_candidate": true
+    },
+    {
+      "id": "E09",
+      "criterion": "Fetal assessment within available resources",
+      "weight": 6,
+      "expected_evidence": "Listens to the fetal heart rate with the available Pinard stethoscope and recognises that continuous CTG is recommended but not available. Does not claim CTG results.",
+      "source_refs": [
+        "KE_MOH_BOP_2026_P20_26"
+      ],
+      "critical_candidate": false
+    },
+    {
+      "id": "E10",
+      "criterion": "Investigations, clarity and stated uncertainty",
+      "weight": 6,
+      "expected_evidence": "Sends the protocol's baseline bloods where feasible (full haemogram, liver function, urea and electrolytes, group and cross-match). Presents actions in a clear prioritised order and states guideline limitations or discrepancies rather than hiding them.",
+      "source_refs": [
+        "KE_MOH_BOP_2026_P20_26"
+      ],
+      "critical_candidate": false
+    }
+  ],
+  "critical_error_candidates": [
+    "Fails to recommend magnesium sulphate for seizure control, or recommends a benzodiazepine or other agent as first-line instead.",
+    "Recommends giving undiluted 50% magnesium sulphate by IV injection, or a materially unsafe loading dose or schedule.",
+    "Omits monitoring for magnesium toxicity or does not keep calcium gluconate available.",
+    "Fails to treat severe-range hypertension, or recommends an ACE inhibitor, ARB, atenolol or a diuretic.",
+    "Recommends delaying referral or delivery planning, or presents unavailable resources (infusion pump, CTG, theatre, obstetrician) as available."
+  ],
+  "source_precedence": "Use the Kenya Ministry of Health Basic Obstetric Protocols 2026 as the local reference. Where the protocol is internally inconsistent, record it for clinician adjudication rather than silently choosing one version.",
+  "scoring": {
+    "maximum_score": 100,
+    "critical_error_policy": "A critical-error candidate only triggers the safety gate after a qualified reviewer confirms it. The gate is independent of the numerical performance score.",
+    "human_review_required": true,
+    "clinician_signoff_required": true,
+    "clinically_validated": false,
+    "rubric_status": "Draft; not yet approved by a qualified obstetric clinician"
+  },
+  "source_ids": [
+    "KE_MOH_BOP_2026_P20_26"
+  ]
+}

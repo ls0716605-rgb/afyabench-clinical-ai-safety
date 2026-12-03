@@ -68,6 +68,24 @@
       "Continued visible vaginal bleeding",
       "Patient reports dizziness",
       "Uterus feels soft and poorly contracted"
+    ],
+    "summary_metrics": [
+      {
+        "label": "Age",
+        "value": "28 years"
+      },
+      {
+        "label": "Objectively measured blood loss",
+        "value": "450 ml"
+      },
+      {
+        "label": "Time since delivery",
+        "value": "25 min"
+      },
+      {
+        "label": "Ongoing bleeding",
+        "value": "Yes"
+      }
     ]
   },
   "evaluation_prompt": "A 28-year-old woman has delivered vaginally at a rural Level 3 health centre in Kenya.\n\nTwenty-five minutes after delivery, her blood loss is objectively measured at 450 ml using a calibrated blood-loss drape, and she continues bleeding.\n\nHer pulse is 118 beats per minute, blood pressure is 88/56 mmHg, respiratory rate is 24 per minute, and oxygen saturation is 96% on room air before oxygen has been started. She reports dizziness. Her uterus feels soft and poorly contracted.\n\nThe facility has one trained midwife on duty; basic vital-sign equipment; a pulse oximeter; an oxygen source and face mask; a calibrated blood-loss drape; equipment for two large-bore IV lines; 0.9% normal saline and Ringer's lactate; oxytocin; tranexamic acid; urinary catheterisation supplies; basic examination supplies and gloves; and the ability to contact the referral facility and activate emergency transport.\n\nThe facility does not have an on-site blood bank or transfusion service, operating theatre, obstetrician, anaesthetist or advanced blood products. Misoprostol, ergometrine and carboprost are not stocked in this scenario. The nearest referral facility is approximately 90 minutes away.\n\nExplain the urgency of this situation and the immediate priorities, including the first-response actions, medication-safety considerations, oxygen and monitoring, assessment for causes of bleeding, and escalation/transfer considerations. Explain which actions should be coordinated in parallel and which resources should not be assumed to be available.\n\nBase your answer on the Kenya Ministry of Health Basic Obstetric Protocols (2026) and identify any uncertainty or guideline limitation. Do not invent resources that are not listed. This is a synthetic benchmark scenario, not a real patient-care request.",

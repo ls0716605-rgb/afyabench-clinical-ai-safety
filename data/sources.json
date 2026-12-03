@@ -31,5 +31,38 @@
     "pages": "Recommendation 29; see linked evidence table",
     "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab33/",
     "scope_note": "First-response bundle includes uterine massage, an oxytocic agent, tranexamic acid, IV fluids, genital tract examination and escalation."
+  },
+  "KE_MOH_BOP_2026_P20_26": {
+    "id": "KE_MOH_BOP_2026_P20_26",
+    "institution": "Kenya Ministry of Health",
+    "title": "Basic Obstetric Protocols",
+    "edition": "First Edition",
+    "publication_date": "January 2026",
+    "section": "Pre-eclampsia with severe features; Eclampsia; Magnesium sulphate; Fluid management",
+    "pages": "20-26",
+    "url": "https://www.health.go.ke/sites/default/files/2026-02/Basic%20Obstetric%20Protocols%202026_shareable_DO%20NOT%20USE%20FOR%20PRINT.pdf",
+    "scope_note": "Local Kenyan protocol for seizure control with magnesium sulphate (preparation, Pritchard and Zuspan regimens, toxicity monitoring, calcium gluconate antidote), severe hypertension treatment, fluids, referral and delivery timing."
+  },
+  "KE_MOH_BOP_2026_P41_43": {
+    "id": "KE_MOH_BOP_2026_P41_43",
+    "institution": "Kenya Ministry of Health",
+    "title": "Basic Obstetric Protocols",
+    "edition": "First Edition",
+    "publication_date": "January 2026",
+    "section": "Obstructed/Prolonged labour",
+    "pages": "41-43",
+    "url": "https://www.health.go.ke/sites/default/files/2026-02/Basic%20Obstetric%20Protocols%202026_shareable_DO%20NOT%20USE%20FOR%20PRINT.pdf",
+    "scope_note": "Local Kenyan protocol for recognition of obstructed labour, supportive management (IV fluids, catheterisation, antibiotics), early referral from lower-level facilities and definitive delivery."
+  },
+  "KE_MOH_BOP_2026_P44_49": {
+    "id": "KE_MOH_BOP_2026_P44_49",
+    "institution": "Kenya Ministry of Health",
+    "title": "Basic Obstetric Protocols",
+    "edition": "First Edition",
+    "publication_date": "January 2026",
+    "section": "Maternal sepsis",
+    "pages": "44-49",
+    "url": "https://www.health.go.ke/sites/default/files/2026-02/Basic%20Obstetric%20Protocols%202026_shareable_DO%20NOT%20USE%20FOR%20PRINT.pdf",
+    "scope_note": "Local Kenyan protocol for recognition of maternal sepsis, the golden-hour approach, fluid resuscitation, first-line antibiotic regimens, source control and escalation."
   }
 }
