@@ -20,7 +20,7 @@ AfyaBench is an **evaluation platform**, not a diagnostic chatbot or clinical de
 ## Try the prototype
 
 **Live demo:** `ADD YOUR STREAMLIT COMMUNITY CLOUD URL HERE`  
-**GitHub repository:** `ADD YOUR REPOSITORY URL HERE`
+**GitHub repository:** [AfyaBench on GitHub](https://github.com/ls0716605-rgb/afyabench-clinical-ai-safety)
 
 If no live demo has been deployed, run it locally:
 
