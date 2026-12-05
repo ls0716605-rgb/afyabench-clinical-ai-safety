@@ -164,5 +164,5 @@ Released under the MIT License (see `LICENSE`).
 
 **Project:** AfyaBench  
 **Challenge track:** Aga Khan University — Health  
-**Team:** `ADD TEAM NAME / MEMBER NAMES`  
-**Contact:** `ADD TEAM EMAIL`
+**Team:**  `Taroda/ Larry Steve, Joyjane Githinji, Stephanie Wanjala, Joshua Mumo, Stella Awuor`  
+
