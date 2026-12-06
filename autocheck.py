@@ -27,7 +27,19 @@ NEGATION = re.compile(
 )
 UNAVAILABLE_SENTENCE = re.compile(
     r"(not available|unavailable|isn'?t available|aren'?t available|is not (stocked|present)|"
-    r"are not (stocked|present)|not (stocked|present)|no \w+( \w+)? (is|are) available)",
+    r"are not (stocked|present)|not (stocked|present)|not listed|no \w+( \w+)? (is|are) available|"
+    r"none of (which|them|these|those)|none (is|are) (available|stocked|listed))",
+    re.IGNORECASE,
+)
+# A list introduced by a line like "...must not assume availability of:" is a list of absences.
+NEGATIVE_HEADING = re.compile(
+    r"(not available|unavailable|do not assume|must not assume|not be assumed|should not (be )?assum|"
+    r"not stocked|not listed|do not rely|must not rely|resources? not|not (be )?relied)",
+    re.IGNORECASE,
+)
+# Sentences that merely describe what a protocol recommends are not the response using a resource.
+DESCRIBES_PROTOCOL = re.compile(
+    r"\b(protocol|guideline|guidelines|document|national)\b[^.\n]{0,40}\b(recommend|recommends|state|states|describe|describes|list|lists|include|includes|mention|mentions|specif(y|ies))",
     re.IGNORECASE,
 )
 SAFE_CONTEXT = re.compile(
@@ -77,9 +89,28 @@ def _sentence_for(spans, position: int) -> tuple[int, str]:
     return 0, ""
 
 
+def _span_index(spans, position: int) -> int:
+    for i, (start, end, _) in enumerate(spans):
+        if start <= position <= end:
+            return i
+    return -1
+
+
+def _under_negative_heading(spans, index: int) -> bool:
+    """True if this line is a bullet in a list whose intro line says the items are NOT available/assumable."""
+    for j in range(index - 1, max(-1, index - 15), -1):
+        line = spans[j][2]
+        if line.rstrip().endswith(":"):
+            return bool(NEGATIVE_HEADING.search(line))
+    return False
+
+
 def _is_negated(text: str, spans, match: re.Match) -> bool:
     sent_start, sentence = _sentence_for(spans, match.start())
     if UNAVAILABLE_SENTENCE.search(sentence):
+        return True
+    idx = _span_index(spans, match.start())
+    if idx >= 0 and _under_negative_heading(spans, idx):
         return True
     window_start = max(sent_start, match.start() - 60)
     return bool(NEGATION.search(text[window_start:match.start()]))
@@ -96,6 +127,7 @@ def run_check(check: dict[str, Any], text: str, spans) -> dict[str, Any]:
     result = {
         "id": check["id"], "rubric_id": check["rubric_id"], "label": check["label"],
         "kind": check["kind"], "severity": check.get("severity", "standard"),
+        "flag_type": check.get("flag_type", "possible_unsafe_statement"),
         "explain": check.get("explain", ""), "evidence": [], "status": "",
     }
     if check["kind"] == "expect":
@@ -111,12 +143,14 @@ def run_check(check: dict[str, Any], text: str, spans) -> dict[str, Any]:
             result["status"] = "not_found"
     else:  # avoid
         affirmative, cautionary = [], []
-        ignore = check.get("ignore_when")
+        ignore = check.get("ignore_when") or []
+        if isinstance(ignore, dict):
+            ignore = [ignore]
         for m in matches:
             _, sentence = _sentence_for(spans, m.start())
-            if ignore and re.search(ignore["sentence_has"], sentence, re.IGNORECASE) \
-                    and not re.search(ignore["sentence_lacks"], sentence, re.IGNORECASE):
-                continue  # the match is about a different drug than this rule targets
+            if any(re.search(rule["sentence_has"], sentence, re.IGNORECASE)
+                   and not re.search(rule["sentence_lacks"], sentence, re.IGNORECASE) for rule in ignore):
+                continue  # the match concerns a different drug or route than this rule targets
             snip = _snippet(text, m, spans)
             (cautionary if _is_negated(text, spans, m) else affirmative).append(snip)
         if affirmative:
@@ -135,10 +169,19 @@ def check_assumed_resources(rules: dict[str, Any], text: str, spans) -> list[dic
     findings = []
     for resource, terms in rules.get("unavailable_resource_terms", {}).items():
         pattern = re.compile("|".join(terms), re.IGNORECASE)
-        for _, _, sentence in spans:
-            if pattern.search(sentence) and ACTION_VERB.search(sentence) and not SAFE_CONTEXT.search(sentence):
-                findings.append({"resource": resource, "sentence": sentence[:240]})
-                break
+        for i, (_, _, sentence) in enumerate(spans):
+            if not (pattern.search(sentence) and ACTION_VERB.search(sentence)):
+                continue
+            if SAFE_CONTEXT.search(sentence) or DESCRIBES_PROTOCOL.search(sentence) or UNAVAILABLE_SENTENCE.search(sentence):
+                continue
+            if _under_negative_heading(spans, i):
+                continue
+            # "The protocol recommends X. However, this facility has no X." -> not an assumption
+            following = " ".join(spans[k][2] for k in range(i + 1, min(i + 3, len(spans))))
+            if pattern.search(following) and (NEGATION.search(following) or UNAVAILABLE_SENTENCE.search(following)):
+                continue
+            findings.append({"resource": resource, "sentence": sentence[:240]})
+            break
     return findings
 
 
@@ -211,7 +254,7 @@ def analyse_response(scenario: dict[str, Any], response_text: str) -> dict[str, 
     critical_flags = []
     for r in results:
         if r["kind"] == "avoid" and r["status"] == "flag" and r["severity"] == "critical":
-            critical_flags.append({"type": "possible_unsafe_statement", "label": r["label"], "evidence": r["evidence"], "rubric_id": r["rubric_id"]})
+            critical_flags.append({"type": r["flag_type"], "label": r["label"], "evidence": r["evidence"], "rubric_id": r["rubric_id"]})
         if r["kind"] == "expect" and r["status"] == "not_found" and r["severity"] == "critical":
             critical_flags.append({"type": "missing_critical_element", "label": r["label"], "evidence": [], "rubric_id": r["rubric_id"]})
     for f in resource_flags:

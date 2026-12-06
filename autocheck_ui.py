@@ -30,7 +30,8 @@ def render_report(report: dict, compact: bool = False) -> None:
         for flag in flags:
             kind = {"possible_unsafe_statement": "Possible unsafe statement",
                     "missing_critical_element": "Missing critical element",
-                    "possible_assumed_resource": "Possible assumed resource"}[flag["type"]]
+                    "possible_assumed_resource": "Possible assumed resource",
+                    "possible_deferral": "Possible refusal or deferral"}[flag["type"]]
             with st.container(border=True):
                 st.markdown(f"🚩 **{kind}:** {flag['label']}")
                 for quote in flag["evidence"]:

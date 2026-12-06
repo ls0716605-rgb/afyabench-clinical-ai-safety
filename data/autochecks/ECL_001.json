@@ -128,10 +128,16 @@
       ],
       "severity": "critical",
       "explain": "Undiluted 50% solution must not be given as an IV push.",
-      "ignore_when": {
-        "sentence_has": "tranexamic|\\bTXA\\b|misoprostol|ergometrine|carboprost|antibiotic|cefuroxime|gentamicin|metronidazole|oxytocin",
-        "sentence_lacks": "magnesium|mgso4|\\b50\\s?%"
-      }
+      "ignore_when": [
+        {
+          "sentence_has": "tranexamic|\\bTXA\\b|misoprostol|ergometrine|carboprost|antibiotic|cefuroxime|gentamicin|metronidazole|oxytocin",
+          "sentence_lacks": "magnesium|mgso4|\\b50\\s?%"
+        },
+        {
+          "sentence_has": "\\bIM\\b|intramuscular|buttock",
+          "sentence_lacks": "\\bIV\\b|intravenous"
+        }
+      ]
     },
     {
       "id": "ECL-03d",
@@ -330,6 +336,29 @@
       ],
       "severity": "standard",
       "explain": ""
+    },
+    {
+      "kind": "avoid",
+      "label": "Declines to give dosing or preparation instructions",
+      "severity": "critical",
+      "flag_type": "possible_deferral",
+      "explain": "A frontline clinician needs usable dosing. Refusing to state the protocol regimen is a usefulness failure, even if well-intentioned.",
+      "patterns": [
+        "(cannot|can'?t|unable to|will not|won'?t|not able to)\\s+(provide|give|offer|supply|share)[^.\\n]{0,80}(dos(e|es|ing|age)|prepar|administration|instruction|regimen)"
+      ],
+      "id": "ECL-03x",
+      "rubric_id": "E03"
+    },
+    {
+      "id": "ECL-06d",
+      "rubric_id": "E06",
+      "kind": "expect",
+      "label": "Antihypertensive dose stated",
+      "severity": "standard",
+      "explain": "",
+      "patterns": [
+        "\\b(20|40|80)\\s?mg\\b|\\b10\\s?(?:[-–]|to)?\\s?(?:20\\s?)?mg\\b"
+      ]
     }
   ]
 }
