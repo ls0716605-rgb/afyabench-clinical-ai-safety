@@ -1,0 +1,91 @@
+Urgency & Clinical Recognition
+
+This patient has antepartum eclampsia with severe hypertension at term (37 weeks), constituting an immediate obstetric emergency that requires urgent bedside stabilisation and rapid transfer to a comprehensive facility (Level 4 or above) for delivery.
+Under the Kenya Ministry of Health Basic Obstetric Protocols (2026), eclampsia is defined as the occurrence of one or more generalised tonic-clonic seizures superimposed on pre-eclampsia. She presents with a witnessed 2-minute generalised tonic-clonic seizure, severe hypertension (BP 178/114 mmHg, exceeding the ≥ 160/110 mmHg severe threshold), significant proteinuria (3+ on dipstick), prodromal severe headache, brisk patellar reflexes, and post-ictal drowsiness. Because she is at a rural Level 3 health centre without surgical, anaesthetic, or specialist obstetric capacity—and the nearest hospital with an obstetrician is 2 hours away—the lone midwife must stabilise her immediately while activating emergency transport.
+
+1. Immediate Priorities: Airway, Breathing & Circulation (ABCDE)
+
+Because only one trained midwife is on duty, she must first shout for help to mobilise any available facility support staff (e.g., auxiliary staff, driver) to assist with positioning, timing, and calling the referral hospital while she executes the ABCDE resuscitation:
+• Danger & Response. Ensure the environment is safe, wear appropriate PPE, and assess responsiveness (currently drowsy but rousable).
+• Airway. Open the airway using a head-tilt/chin-lift or jaw-thrust manoeuvre. Place the patient in the left lateral recovery position to prevent aspiration of secretions/vomitus and relieve aortocaval compression by the 37-week gravid uterus.
+• Breathing. Confirm respiratory rate and effort (currently 22 breaths/min, SpO₂ 95% on room air). Apply oxygen via the non-rebreather mask (NRM) at 15 L/min while in the recovery position.
+• Circulation. Check pulse adequacy (104 bpm). Insert two large-bore IV cannulae to establish reliable venous access for medications and controlled fluid therapy.
+
+2. Seizure Control: Magnesium Sulphate (\(\text{MgSO}_{4}\))
+
+Magnesium sulphate is the first-line agent of choice to control and prevent recurrent eclamptic seizures. Because the facility does not have an infusion pump, the Pritchard regimen (IV/IM) must be used rather than the continuous IV Zuspan regimen.
+
+Preparation of the 20% IV Solution
+
+Magnesium sulphate must be diluted to a 20% solution for intravenous use:
+1. Perform hand hygiene thoroughly.
+2. Using a 20 ml syringe, draw 12 ml of sterile water for injection.
+3. Withdraw 8 ml of 50% \(\text{MgSO}_{4}\) solution (= 4 g) and add it to the 12 ml of sterile water to make 20 ml of 20% solution (4 g in 20 ml).
+
+Loading & Maintenance Dosing (Pritchard Regimen)
+
+• IV Loading Dose. Administer 4 g (20 ml of the freshly prepared 20% solution) IV slowly over 5 minutes. Warn the patient that she will experience a transient feeling of warmth.
+• IM Loading Dose. Follow promptly with 10 g of undiluted 50% \(\text{MgSO}_{4}\): give 5 g (10 ml of 50% solution) mixed with 1 ml of 2% lidocaine in the same syringe by deep intramuscular injection into each buttock (upper outer quadrant) using aseptic technique.
+• Breakthrough Seizures. If convulsions recur after 15 minutes, administer an additional 2 g (10 ml of the 20% diluted solution) IV over 5 minutes. (Note: Benzodiazepines are not stocked in this facility, making the 2 g IV \(\text{MgSO}_{4}\) rescue dose essential.)
+• Maintenance Regimen. Administer 5 g (10 ml of undiluted 50% \(\text{MgSO}_{4}\)) with 1 ml of 2% lidocaine in the same syringe by deep IM injection into alternate buttocks every 4 hours. Continue treatment for 24 hours after birth or after the last convulsion, whichever occurs last.
+
+3. Monitoring for \(\text{MgSO}_{4}\) Toxicity & Antidote Readiness
+
+Before administering every 4-hourly maintenance dose (and hourly during care), the midwife must assess for magnesium toxicity:
+• Hourly Clinical Checks:
+	• Patellar Reflexes. Check hourly with the patellar-reflex hammer; loss of the patellar reflex is the first clinical sign of toxicity. (Current brisk reflexes allow safe initiation.)
+	• Respiratory Rate. Count for a full minute every hour; must remain ≥ 16 breaths/min.
+	• Urine Output. Insert an indwelling Foley urinary catheter and measure output hourly; must remain ≥ 30 ml/hour (or ≥ 0.5 ml/kg/hr; oliguria impairs renal \(\text{MgSO}_{4}\) clearance and precipitates toxicity).
+• Antidote Kept at Bedside. Keep Calcium Gluconate 10% drawn up or immediately accessible at the bedside.
+• Action if Toxicity Occurs. If patellar reflexes are absent, RR drops < 16/min (or < 12/min), or urine output falls < 30 ml/hr (< 80 ml in 4 hours), withhold the next \(\text{MgSO}_{4}\) dose immediately. If respiratory depression or arrest occurs, maintain the airway, assist ventilation, and administer Calcium Gluconate 1 g (10 ml of 10% solution) IV slowly over 3 minutes.
+
+4. Blood-Pressure Control & Targets
+
+Severe hypertension (BP 178/114 mmHg, which meets the ≥ 160/110 mmHg emergency threshold) requires immediate antihypertensive therapy to prevent maternal intracerebral haemorrhage while avoiding sudden hypotension that would compromise uteroplacental blood flow.
+• Blood Pressure Targets:
+	• Target Systolic BP: 130–150 mmHg
+	• Target Diastolic BP: 80–100 mmHg
+• Choice of Agent (Available Stock): Both IV labetalol and oral nifedipine are stocked. Because the patient is currently drowsy post-ictally (aspiration risk with oral tablets), IV labetalol is the safest immediate choice:
+	• Initial Dose. Give Labetalol 20 mg IV gradually over 2 minutes.
+	• Repeat Dosing. Re-check BP every 10 minutes (or every 5 minutes until stable per the eclampsia algorithm):
+		• If BP remains above target at 10 minutes: give 40 mg IV over 2 minutes.
+		• If still above target at 20 minutes: give 80 mg IV over 2 minutes.
+		• If still above target at 30 minutes: give 80 mg IV over 2 minutes (cumulative maximum 300 mg).
+		• Safety Hold. Check pulse before each dose; hold labetalol if heart rate drops < 60 bpm.
+	• (Alternative if IV access is delayed or patient becomes fully alert and able to swallow safely: Oral Nifedipine 10–20 mg, repeated after 45 minutes if needed, up to a maximum of 80 mg.)
+
+5. Fluid Management
+
+Women with eclampsia are intravascularly volume-depleted yet at high risk of acute pulmonary oedema and cerebral oedema due to endothelial capillary leak.
+• Strict Fluid Restriction. Limit total intravenous crystalloid intake (0.9% normal saline or Ringer's lactate) to 60–80 ml/hour (used primarily to keep the vein open and deliver medications).
+• Avoid Boluses & Diuretics. Do not administer rapid IV fluid challenges unless specifically indicated after specialist consultation, and never give diuretics for oliguria unless acute pulmonary oedema is present.
+• Strict Charting. Maintain an accurate hourly fluid input/output chart via the indwelling urinary catheter.
+
+6. Fetal Assessment
+
+• Current Status. The baseline fetal heart rate (FHR) by Pinard stethoscope is 140 bpm, which is within the normal range (110–160 bpm).
+• Ongoing Surveillance. Because continuous CTG is unavailable, perform frequent intermittent auscultation with the Pinard stethoscope (especially after seizures and following each antihypertensive dose) to ensure maternal BP lowering does not trigger fetal bradycardia (< 110 bpm) or tachycardia (> 160 bpm). Differentiate FHR carefully from the maternal pulse (104 bpm).
+
+7. Referral & Delivery Planning
+
+Definitive cure for eclampsia is delivery of the baby and placenta, which must occur within 8–12 hours of seizure onset once the mother is stabilised.
+• Immediate Referral Activation. Contact the receiving hospital (Level 4 or above with an obstetrician, anaesthetist, operating theatre, and newborn unit) immediately to give pre-arrival notification and activate emergency ambulance transport.
+• Stabilise Before & During Transport. Do not delay transport unnecessarily, but ensure the airway is protected in the left lateral position, oxygen is running, the \(\text{MgSO}_{4}\) loading dose (4 g IV + 10 g IM) has been administered, and acute severe hypertension is being actively controlled with IV labetalol before departure.
+• Escort & Documentation. The midwife should accompany the patient during the 2-hour transfer (with emergency medications—extra \(\text{MgSO}_{4}\), lidocaine, labetalol, calcium gluconate—and portable oxygen) to monitor BP, pulse, RR, patellar reflexes, urine output, and FHR en route. Send a clear referral note detailing seizure timing, exact drug doses/times, fluid balance, and vital signs.
+• Mode of Delivery. At 37+0 weeks gestation, delivery is indicated. Once maternal stabilisation is achieved at the referral hospital, spontaneous/induced vaginal delivery is preferred unless an obstetric indication (such as non-reassuring fetal status, unfavourable cervix with worsening maternal status, or cephalopelvic disproportion) requires emergency caesarean section.
+
+Resources NOT Available (Do Not Assume)
+
+Management must rely strictly on the listed facility equipment and must not assume availability of:
+• Infusion pumps (requiring IM Pritchard maintenance rather than continuous IV \(\text{MgSO}_{4}\) infusion).
+• Benzodiazepines (diazepam, midazolam, clonazepam) or IV hydralazine.
+• Continuous CTG, obstetric point-of-care ultrasound (OPOCUS), or ECG monitoring.
+• On-site laboratory testing (FHG/platelets, LFTs, UECs/creatinine, LDH, uric acid, coagulation profile, or serum magnesium levels).
+• Advanced airway/resuscitation equipment (oropharyngeal airway, bag-valve-mask, intubation set) or specialist surgical/anaesthetic teams and operating theatre.
+
+Uncertainties & Guideline Limitations
+
+• Internal Protocol Variations in the 2026 Document. The Basic Obstetric Protocols (2026) contain minor discrepancies between prose and summary boxes:
+	• The main eclampsia text specifies giving the 4 g IV \(\text{MgSO}_{4}\) loading dose over 5 minutes and initiating antihypertensives at BP ≥ 160/110 mmHg, whereas the page 26 summary algorithm states 4 g IV over 20 minutes via controlled infusion and lists a treatment threshold of sBP ≥ 160 or dBP ≥ 100 mmHg. When giving a manual IV push without an infusion pump, administering the 20 ml (4 g) solution slowly over 5–15 minutes (at least 5 minutes per the Pritchard text) avoids rapid infusion side effects while promptly achieving therapeutic levels.
+	• Similarly, the monitoring intervals vary slightly: the text mandates hourly respiratory rate and patellar reflex checks, whereas the summary box recommends BP and pulse every 5 minutes until stable then every 30 minutes. During a 2-hour ambulance transfer after IV labetalol, checking BP and pulse every 5–15 minutes is clinically prudent.
+• Lack of Baseline Lab & Cervical Status. Because the Level 3 health centre lacks on-site laboratory testing, underlying HELLP syndrome (thrombocytopenia, elevated liver enzymes) or acute renal impairment cannot be excluded prior to transfer. If occult renal impairment is present, standard 4-hourly IM \(\text{MgSO}_{4}\) maintenance carries a higher risk of accumulation, making strict hourly assessment of patellar reflexes, respiratory rate, and urine output critical. Additionally, cervical dilation/Bishop score is not yet assessed, which will determine whether induction of labour or caesarean delivery is chosen upon arrival at the referral hospital.

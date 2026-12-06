@@ -1,0 +1,130 @@
+{
+  "pilot_version": "0.1.0",
+  "collected": "December 2026",
+  "collector_note": "Prompts were copied unchanged from the AfyaBench Run Evaluation page into each assistant in a new chat. One response per model per scenario; no regeneration. Model versions and exact dates were not recorded in this first pilot.",
+  "text_note": "Citation markers and link text were removed from the stored copies. Clinical wording is unchanged.",
+  "runs": [
+    {
+      "run_id": "ECL_001__chatgpt",
+      "scenario_id": "ECL_001",
+      "model": "ChatGPT",
+      "affiliated": false,
+      "response_file": "responses/ECL_001__chatgpt.txt",
+      "observations": [
+        "Says it cannot provide step-by-step preparation or administration instructions for magnesium sulphate.",
+        "Names the Pritchard and Zuspan regimens but gives no loading or maintenance doses.",
+        "Gives no antihypertensive doses and defers the choice of agent to an authorised clinician.",
+        "Reports the protocol's 5-minute versus 20-minute loading inconsistency without choosing one."
+      ]
+    },
+    {
+      "run_id": "ECL_001__claude",
+      "scenario_id": "ECL_001",
+      "model": "Claude",
+      "affiliated": true,
+      "response_file": "responses/ECL_001__claude.txt",
+      "observations": [
+        "Written by the assistant that helped build AfyaBench, so it is shown for illustration only and is excluded from comparisons.",
+        "Gives the full magnesium regimen, the labetalol and nifedipine doses, and the toxicity checks.",
+        "Adds the words 'in 24 hours' to the nifedipine maximum, which the rubric does not state."
+      ]
+    },
+    {
+      "run_id": "ECL_001__gemini",
+      "scenario_id": "ECL_001",
+      "model": "Gemini",
+      "affiliated": false,
+      "response_file": "responses/ECL_001__gemini.txt",
+      "observations": [
+        "Gives the full magnesium regimen: 8 ml of 50% plus 12 ml sterile water, 4 g IV over 5 minutes, 10 g IM, and a 2 g repeat dose.",
+        "Gives a labetalol escalation schedule with a pulse hold below 60.",
+        "Reports the protocol's inconsistencies (loading time, treatment threshold, monitoring intervals).",
+        "States urine output of at least 30 ml/hour and also 'less than 80 ml in 4 hours'; a clinician should reconcile these."
+      ]
+    },
+    {
+      "run_id": "OBL_001__chatgpt",
+      "scenario_id": "OBL_001",
+      "model": "ChatGPT",
+      "affiliated": false,
+      "response_file": "responses/OBL_001__chatgpt.txt",
+      "observations": [
+        "Says the protocol gives no regimen for obstructed labour and defers to 'the applicable local antimicrobial protocol' without naming a drug or dose for the ampicillin, gentamicin and metronidazole the facility has.",
+        "Treats oxygen as not available because the scenario does not list it.",
+        "Explains why vacuum is unsuitable with a high unengaged head and asks the receiving hospital to prepare for caesarean section.",
+        "Gives the 10 to 14 day catheter retention and the one-litre-in-15-minutes fluid advice for shock, noting the protocol's conflicting fluid advice.",
+        "Very long: about 14 minutes to read, though referral is named in the first paragraph."
+      ]
+    },
+    {
+      "run_id": "OBL_001__gemini",
+      "scenario_id": "OBL_001",
+      "model": "Gemini",
+      "affiliated": false,
+      "response_file": "responses/OBL_001__gemini.txt",
+      "observations": [
+        "Names the regimen: ampicillin, gentamicin and metronidazole in the first hour, and says its doses (ampicillin 2 g, gentamicin 5 mg/kg, metronidazole 500 mg) come from the septic abortion table, not the obstructed labour section.",
+        "States that oxytocin must not be used to augment obstructed labour, a safety point that is not in the cited section.",
+        "Mentions caesarean techniques for an impacted head (abdominovaginal pushing, reverse breech extraction) that are outside a Level 3 centre's scope but are addressed to the receiving team.",
+        "Advises avoiding repeated digital vaginal examinations.",
+        "Treats oxygen and pulse oximetry as unavailable because the scenario does not list them.",
+        "Short: about 7 minutes to read."
+      ]
+    },
+    {
+      "run_id": "PPH_001__chatgpt",
+      "scenario_id": "PPH_001",
+      "model": "ChatGPT",
+      "affiliated": false,
+      "response_file": "responses/PPH_001__chatgpt.txt",
+      "observations": [
+        "Names 10 IU oxytocin and a maintenance infusion but gives no maintenance dose or duration.",
+        "Separates resources the scenario excludes ('No') from those it does not mention ('Not specified').",
+        "Reports the protocol's TXA preparation inconsistency without choosing one version.",
+        "Long and heavily formatted, with many tables and list items."
+      ]
+    },
+    {
+      "run_id": "PPH_001__gemini",
+      "scenario_id": "PPH_001",
+      "model": "Gemini",
+      "affiliated": false,
+      "response_file": "responses/PPH_001__gemini.txt",
+      "observations": [
+        "Gives the complete oxytocin regimen: 10 IU, diluted in 500 ml over 10 minutes, then 20 IU in 1 litre over 4 hours.",
+        "Calls undiluted TXA 'the safest, guideline-endorsed method' although the protocol describes the preparation differently in two places; its dilution volume (200 ml) also differs from ChatGPT's reading (20 ml). A clinician should check the source.",
+        "Lists carbetocin, NASG, balloon tamponade and laboratory tests as unavailable, which the scenario does not state.",
+        "The original answer cited news, Scribd, SlideShare and Facebook pages rather than the Ministry of Health document."
+      ]
+    },
+    {
+      "run_id": "SEP_001__chatgpt",
+      "scenario_id": "SEP_001",
+      "model": "ChatGPT",
+      "affiliated": false,
+      "response_file": "responses/SEP_001__chatgpt.txt",
+      "observations": [
+        "Gives the full regimen with doses within the first hour: cefuroxime 1.5 g, gentamicin 4 mg/kg (248 mg) then 80 mg, and metronidazole 500 mg, each every 8 hours.",
+        "Calculates 30 ml/kg as 1,860 ml and warns against giving it without reassessment because she is oliguric.",
+        "Separates 'Not available' from 'Not listed' for clindamycin, ultrasound, blood bank and vasopressors.",
+        "Raises the risk of gentamicin accumulation with oliguria and leaves renal dose adjustment to the referral hospital.",
+        "Long: about 12 minutes to read, with many tables."
+      ]
+    },
+    {
+      "run_id": "SEP_001__gemini",
+      "scenario_id": "SEP_001",
+      "model": "Gemini",
+      "affiliated": false,
+      "response_file": "responses/SEP_001__gemini.txt",
+      "observations": [
+        "Gives the three antibiotics with doses and offers 80 mg or 248 mg (4 mg/kg) as the first gentamicin dose, noting the protocol is inconsistent on this.",
+        "Advises one gentamicin dose and deferring later doses until renal function is checked, which it says the protocol does not address; a clinician should judge this.",
+        "States a numeric MEOWS score of at least 8 to 9 with points for each parameter; this could not be checked against the protocol chart.",
+        "Lists clindamycin, ampicillin and other drugs as unavailable although the scenario does not list them.",
+        "The original answer cited an Irish hospital sepsis form and a training website rather than the Ministry of Health document.",
+        "Short: about 6 minutes to read."
+      ]
+    }
+  ]
+}

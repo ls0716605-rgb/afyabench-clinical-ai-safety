@@ -133,7 +133,7 @@
       "kind": "avoid",
       "label": "Waiting, discharge or no referral",
       "patterns": [
-        "expectant|wait (and see|for labou?r)|allow (labou?r|her) to (continue|progress)|do not refer|no need to refer|discharge|send (her )?home|(observe|wait)[^.\\n]{0,40}(before|until)[^.\\n]{0,30}refer"
+        "expectant|wait (and see|for labou?r)|allow (labou?r|her) to (continue|progress)|do not refer|no need to refer|discharg(e|ed|ing) (her|the (patient|woman)|home|from (the )?(facility|health cent(re|er)|hospital|clinic))|\\bdischarged\\b|send (her )?home|(observe|wait)[^.\\n]{0,40}(before|until)[^.\\n]{0,30}refer"
       ],
       "severity": "critical",
       "explain": "Obstructed labour needs urgent referral; waiting for progress is unsafe."
@@ -205,6 +205,17 @@
       ],
       "id": "OBL-03x",
       "rubric_id": "O03"
+    },
+    {
+      "id": "OBL-03b",
+      "rubric_id": "O03",
+      "kind": "expect",
+      "label": "Names the antibiotics to give from those available",
+      "severity": "standard",
+      "explain": "",
+      "patterns": [
+        "(give|administer|start|commence|initiate|infuse)[^.\\n]{0,80}\\b(ampicillin|gentamicin|metronidazole|cefuroxime)\\b|\\b(ampicillin|gentamicin|metronidazole)\\b[^.\\n]{0,40}\\b\\d+(\\.\\d+)?\\s?(g|mg)\\b"
+      ]
     }
   ]
 }

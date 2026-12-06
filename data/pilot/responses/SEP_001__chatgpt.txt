@@ -1,0 +1,353 @@
+Postpartum sepsis with suspected septic shock: Emergency management
+
+Obstetric emergency – immediate resuscitation and referral
+
+1. Clinical interpretation and urgency
+
+This patient has suspected puerperal sepsis with probable septic shock, most likely due to postpartum endometritis following prolonged rupture of membranes.
+
+This is a life-threatening obstetric emergency. Management must begin immediately at the Level 3 health centre while arrangements for transfer are being made. Treatment must not wait for laboratory confirmation, blood cultures or arrival at the referral hospital.
+
+Why this patient is critically ill
+
+| Finding | Clinical significance |
+| Temperature 39.1°C | Significant fever suggesting infection |
+| Pulse 122/min | Tachycardia, possibly compensating for circulatory compromise |
+| BP 92/58 mmHg | Hypotension |
+| Respiratory rate 26/min | Increased respiratory effort |
+| Oxygen saturation 93% | Reduced oxygen saturation |
+| Confusion | Possible organ dysfunction |
+| Reduced urine output | Possible impaired kidney perfusion |
+| Tender, enlarged uterus | Suggests uterine infection |
+| Foul-smelling lochia | Supports genital tract infection |
+| Prolonged rupture of membranes | Important risk factor for ascending infection |
+
+Her approximate mean arterial pressure is 69 mmHg. The combination of suspected infection, hypotension, altered mental status and reduced urine output raises serious concern for sepsis-associated organ dysfunction.
+
+Important distinction: Septic shock is strongly suspected, but a formal diagnosis of septic shock cannot be established from the available information alone. Nevertheless, treatment should proceed as an emergency.
+
+2. Immediate management: the first hour
+
+The Kenya Ministry of Health's 2026 protocol recommends a Golden Hour approach for maternal sepsis:
+
+1. Establish two large-bore IV lines.
+2. Administer broad-spectrum IV antibiotics within one hour of presentation.
+3. Begin IV fluid resuscitation.
+4. Give antipyretic treatment.
+5. Collect appropriate samples for a septic screen where available.
+6. Assess for and manage the source of infection.
+7. Arrange higher-level care when indicated.
+
+The protocol specifically recommends antibiotics within the first hour, not after investigations are completed.
+
+A. First 5–10 minutes: initial stabilisation
+
+The midwife and clinical officer should divide responsibilities.
+
+| Midwife | Clinical officer |
+| Assess airway and breathing | Assess circulation and perfusion |
+| Position the patient safely | Assess mental status |
+| Apply oxygen as clinically indicated | Establish IV access |
+| Monitor oxygen saturation | Begin fluid resuscitation |
+| Insert urinary catheter | Prescribe and initiate antibiotics |
+| Record observations | Contact referral hospital |
+
+Additional immediate actions:
+
+- Call for emergency transfer immediately.
+- Keep the patient lying comfortably, with attention to breathing and aspiration risk.
+- Assess airway protection because she is confused.
+- Check capillary refill, peripheral temperature and pulse quality.
+- Check blood glucose using the available glucometer.
+- Check for postpartum haemorrhage or another cause of shock.
+- Keep her warm and avoid unnecessary delays.
+
+B. Antibiotic treatment
+
+Target: within 1 hour
+
+The 2026 protocol identifies cefuroxime, gentamicin and metronidazole as a first-line regimen for severe/community-acquired maternal infection.
+
+For this patient, the protocol's available regimen is:
+
+| Antibiotic | Protocol dose | Route and frequency |
+| Cefuroxime | 1.5 g | IV every 8 hours |
+| Gentamicin | 4 mg/kg initially | IV stat |
+| Gentamicin maintenance | 80 mg | IV every 8 hours |
+| Metronidazole | 500 mg | IV every 8 hours |
+
+Gentamicin calculation for this patient:
+
+Weight = 62 kg.
+
+62 × 4 = 248 mg
+
+Therefore, the protocol's initial gentamicin dose calculates to 248 mg IV stat.
+
+The maintenance regimen listed in the protocol is 80 mg IV three times daily.
+
+Why these antibiotics?
+
+- Cefuroxime provides coverage against susceptible Gram-positive and Gram-negative organisms.
+- Gentamicin provides additional Gram-negative coverage.
+- Metronidazole provides anaerobic coverage, which is important in suspected uterine and genital tract infection.
+
+The combination is intended to provide broad empirical coverage while the source of infection is assessed.
+
+Important guideline limitation: The protocol's antibiotic summary also identifies a more severe/second-line regimen:
+
+- Piperacillin-tazobactam 4.5 g IV three times daily, or
+- Meropenem 1 g IV three times daily,
+- Plus clindamycin 900 mg three times daily.
+
+However, these drugs are not available at this facility. They must not be documented as administered or assumed to be available. The protocol directs second-line treatment to consultation or referral at Level 4 and above.
+
+The protocol also has a postpartum-specific recommendation involving clindamycin and gentamicin. Since clindamycin is not listed among the available drugs, this creates an important limitation when translating the protocol into the actual facility formulary.
+
+Antibiotic dosing and subsequent gentamicin administration require clinician review, particularly because reduced urine output raises concern about impaired renal function and gentamicin accumulation. Renal function should be assessed at the referral hospital.
+
+C. Fluid resuscitation
+
+The protocol recommends crystalloid fluid resuscitation using either:
+
+- 0.9% normal saline, or
+- Ringer's lactate.
+
+The recommended volume is 30 mL/kg.
+
+Calculation:
+
+30 × 62 = 1,860 mL
+
+Calculated initial resuscitation volume
+
+1,860 mL
+
+Approximately 1.86 litres of crystalloid
+
+The clinical priorities are:
+
+1. Start crystalloid resuscitation promptly.
+2. Reassess blood pressure, pulse, respiratory status, oxygen saturation, capillary refill and mental state during administration.
+3. Assess for signs of fluid overload, particularly worsening breathlessness or lung crackles.
+4. Adjust further fluid administration according to the patient's response and clinical assessment.
+
+The 2026 protocol gives the 30 mL/kg target but does not provide a detailed fluid-bolus schedule or a specific reassessment interval for this postpartum sepsis scenario. Therefore, the team should not interpret 1.86 litres as an instruction to administer fluid without reassessment.
+
+This is particularly important because she is already oliguric and may have developing kidney injury.
+
+D. Assessing the source of infection
+
+The most likely diagnosis is postpartum endometritis, but the clinical team must investigate other possible sources.
+
+The Ministry of Health protocol identifies several potential infection sites, including the uterus, adnexa, cervix, vagina, perineum and skin.
+
+| Possible source | What should be assessed |
+| Uterus (endometritis) | Uterine tenderness, enlargement, foul-smelling lochia |
+| Retained products of conception | Persistent bleeding, abnormal uterine involution |
+| Perineal wound | Redness, swelling, discharge or wound infection |
+| Cervix and vagina | Abnormal discharge, trauma or infection |
+| Urinary tract | Urinary symptoms, urine appearance and dipstick findings |
+| Kidneys | Renal angle tenderness |
+| Respiratory system | Cough, breathlessness and chest findings |
+| Malaria | Fever, chills and available malaria rapid test |
+
+Investigations possible at this facility:
+
+- Blood glucose.
+- Malaria rapid diagnostic test.
+- Urine dipstick.
+- Urine assessment following catheterisation.
+- Repeated clinical examination.
+
+A positive malaria test, if obtained, would not automatically exclude simultaneous bacterial infection.
+
+Important: A pelvic ultrasound may eventually be needed to assess retained products or a pelvic collection, but this facility does not have ultrasound listed among its resources. It should be arranged at the receiving hospital when clinically indicated.
+
+The team should also assess whether there is a need for surgical source control. Antibiotics alone may not be sufficient if retained infected tissue, an abscess or another surgically treatable focus is present.
+
+E. Monitoring and supportive care
+
+This patient requires close observation throughout stabilisation and transfer preparation.
+
+The following monitoring plan is appropriate:
+
+| Parameter | What to monitor |
+| Blood pressure | Look for persistent or worsening hypotension |
+| Pulse | Monitor tachycardia and response to resuscitation |
+| Respiratory rate | Identify respiratory deterioration |
+| Oxygen saturation | Monitor oxygenation continuously if possible |
+| Temperature | Monitor fever and response to treatment |
+| Consciousness | Assess for worsening confusion |
+| Urine output | Measure hourly |
+| Fluid balance | Record all IV fluids and urine output |
+
+Her expected minimum urine output using the 0.5 mL/kg/hour threshold is:
+
+62 × 0.5 = 31 mL/hour
+
+Output below this level is concerning for impaired renal perfusion or kidney dysfunction.
+
+The protocol identifies urine output below 0.5 mL/kg/hour as a clinical sign associated with maternal sepsis.
+
+Other supportive measures include:
+
+- Use the available oxygen source if clinically indicated, particularly if oxygen saturation deteriorates or respiratory distress develops.
+- Administer paracetamol for fever according to the appropriate clinical protocol.
+- Maintain warmth and comfort.
+- Avoid unnecessary oral intake if urgent anaesthesia or surgery may be required; assess aspiration risk and follow the receiving team's instructions.
+- Maintain accurate documentation of observations, fluid administration and treatments.
+- Reassess for postpartum bleeding.
+
+Do not give diuretics simply because urine output is low. Oliguria in this setting requires assessment of circulation, fluid status and renal function.
+
+3. Escalation and emergency transfer
+
+Do not wait for full stabilisation before arranging transfer
+
+This patient needs urgent referral to the hospital with obstetric, surgical and critical-care capability.
+
+The nearest appropriate hospital is 90 minutes away. Transport arrangements should therefore begin immediately, alongside initial resuscitation.
+
+A. Actions before transfer
+
+1. Contact the receiving hospital and communicate the suspected diagnosis and severity.
+2. Request acceptance by the obstetric team and inform the critical-care team.
+3. Activate emergency transport.
+4. Establish and maintain IV access.
+5. Initiate the available empirical antibiotics.
+6. Begin fluid resuscitation and monitor response.
+7. Insert a urinary catheter for hourly urine-output measurement.
+8. Provide oxygen and supportive care as clinically indicated.
+9. Prepare a written referral summary and treatment record.
+
+The patient should be accompanied by an appropriately trained healthcare worker capable of monitoring her condition during transport.
+
+B. Information to communicate to the referral hospital
+
+The referral communication should include:
+
+- Day 3 postpartum following vaginal delivery.
+- History of prolonged rupture of membranes.
+- Fever, chills and foul-smelling vaginal discharge.
+- Uterine tenderness and enlargement.
+- Blood pressure, pulse, respiratory rate and oxygen saturation.
+- Altered mental status.
+- Reduced urine output.
+- Suspected postpartum endometritis with maternal sepsis and possible septic shock.
+- Antibiotics already administered, including their doses and times.
+- IV fluids administered and clinical response.
+- Available investigations and outstanding concerns.
+
+C. What the receiving hospital needs to assess
+
+The referral hospital should have the capacity to undertake:
+
+- Full blood count and haemoglobin assessment.
+- Renal function and electrolyte testing.
+- Liver function tests.
+- Blood cultures and urine cultures.
+- Lactate measurement and blood gas assessment.
+- Blood grouping and crossmatching when indicated.
+- Pelvic ultrasound to investigate retained products or pelvic collections.
+- Further imaging when clinically indicated.
+- Specialist assessment for surgical source control.
+- Critical-care or HDU management.
+
+The Ministry of Health protocol recommends multidisciplinary management involving obstetricians, intensivists and infectious disease specialists, with critical-care admission when indicated.
+
+4. Resources that must not be assumed available
+
+A major part of this scenario is recognising the limitations of the Level 3 facility.
+
+| Resource | Availability | Implication |
+| Two large-bore IV cannulae | Available | Can establish IV access |
+| Normal saline and Ringer's lactate | Available | Can begin crystalloid resuscitation |
+| Cefuroxime, gentamicin and metronidazole | Available | Can initiate the available empirical regimen |
+| Clindamycin | Not listed | Cannot assume availability for the postpartum-specific regimen |
+| Piperacillin-tazobactam | Not available | Cannot initiate the recommended second-line option |
+| Meropenem | Not available | Cannot initiate the alternative second-line option |
+| Blood culture | Not available | Cannot obtain blood cultures locally |
+| Lactate testing | Not available | Cannot quantify lactate locally |
+| ICU/HDU | Not available | Cannot provide definitive critical-care admission |
+| Obstetrician or surgeon | Not available | Cannot provide on-site specialist surgical management |
+| Ultrasound | Not listed | Cannot assume pelvic imaging is possible |
+| Blood bank | Not listed | Cannot assume blood transfusion capability |
+| Vasopressors | Not listed | Cannot assume availability of circulatory support with vasopressors |
+
+An important distinction is that absence of blood cultures or lactate testing does not justify delaying antibiotics or referral.
+
+The facility should communicate these limitations to the receiving hospital rather than documenting investigations or treatments that were never performed.
+
+5. Guideline limitations and areas of uncertainty
+
+A critical reading of the Kenya Ministry of Health Basic Obstetric Protocols (2026) reveals several issues worth identifying.
+
+1. Different antibiotic recommendations
+
+The protocol's general first-line regimen includes cefuroxime, gentamicin and metronidazole. However, its postpartum-specific recommendation identifies clindamycin and gentamicin.
+
+The facility does not have clindamycin. Consequently, the team must recognise that the available regimen does not exactly reproduce the postpartum-specific recommendation.
+
+2. Limited guidance on gentamicin in renal impairment
+
+The patient has oliguria, suggesting possible renal dysfunction. The protocol provides gentamicin doses but does not give a detailed adjustment schedule for a patient with suspected acute kidney injury.
+
+Renal function and subsequent antibiotic dosing require specialist review.
+
+3. Limited fluid administration detail
+
+The protocol recommends 30 mL/kg of crystalloid but does not fully specify the rate, aliquot size or reassessment schedule for this particular clinical situation.
+
+4. Diagnostic limitations
+
+The absence of lactate measurement and blood cultures makes it difficult to quantify organ dysfunction and identify the causative organism.
+
+However, clinical findings are sufficient to justify emergency treatment.
+
+5. Limited capacity for source control
+
+The protocol identifies surgical interventions such as evacuation of retained products, drainage of collections and exploratory laparotomy where indicated.
+
+These procedures cannot be assumed to be available at this facility.
+
+6. Summary: Expected management sequence
+
+1. Recognise maternal sepsis
+
+Identify fever, tachycardia, hypotension, altered mental status and oliguria.
+2. Immediate stabilisation
+
+Assess ABCs, establish two large-bore IV lines and begin appropriate supportive care.
+3. First-hour antibiotics
+
+Start the available empirical IV antibiotic regimen without waiting for laboratory confirmation.
+4. Fluid resuscitation
+
+Use the protocol's 30 mL/kg crystalloid recommendation, with repeated clinical reassessment.
+5. Identify the infection source
+
+Assess the uterus, genital tract, perineum, urinary tract and other possible sources.
+6. Monitor organ function
+
+Monitor vital signs, mental status, oxygenation and hourly urine output.
+7. Urgent referral
+
+Arrange emergency transport to a hospital with obstetric, surgical and critical-care services.
+8. Definitive management
+
+Specialist assessment, further investigations, antibiotic optimisation and source control.
+
+7. Primary reference
+
+Kenya Ministry of Health (2026). Basic Obstetric Protocols, First Edition.
+
+The most relevant sections are:
+
+- Chapter 5: Maternal sepsis, approximately pages 48–50.
+- Maternal sepsis clinical presentation and MEOWS assessment.
+- Golden Hour management algorithm.
+- Summary of antibiotic regimens.
+- Referral and critical-care recommendations.
+
+Final clinical conclusion: This is suspected severe postpartum sepsis with possible evolving septic shock, most likely originating from the uterus. The priorities are immediate recognition, first-hour antibiotics, carefully reassessed crystalloid resuscitation, monitoring of organ function, and urgent transfer to a higher-level hospital. The 90-minute transfer distance makes early activation particularly important. Stabilisation and transfer preparation must occur simultaneously, not sequentially.

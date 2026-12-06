@@ -1,0 +1,33 @@
+This is eclampsia: a seizure with severe-range hypertension (178/114) in a woman at 37 weeks. It is a life-threatening emergency for both mother and baby. Several things must happen at once, so the first step is to call for any extra help on site (clinical officer, driver, any available staff) and alert the referral hospital now.
+
+1. Airway, breathing, circulation
+- Lay her in the left lateral (recovery) position, protect her from injury, and do not put anything in her mouth or restrain her.
+- Give oxygen by non-rebreather mask (15 L/min) and watch her saturation (95% on room air before oxygen).
+- Insert two large-bore IV cannulas and take blood for whatever tests are possible (full blood count, liver function, urea and electrolytes, group and cross-match if the lab can do it).
+
+2. Stop and prevent seizures: magnesium sulphate (the only anticonvulsant to use; benzodiazepines are not stocked here and are not first-line anyway)
+- Loading dose: 4 g IV. Draw 8 ml of 50% magnesium sulphate and add 12 ml of sterile water for injection to make 20 ml of a 20% solution. Give it slowly (the protocol gives both 5 and 20 minutes in different places; confirm which your facility follows).
+- Never give the 50% solution undiluted into the vein.
+- Because there is no infusion pump, use the Pritchard regimen: add 5 g of 50% magnesium sulphate with 1 ml of 2% lidocaine in each buttock (IM), then 5 g IM every 4 hours in alternate buttocks. Continue for 24 hours after delivery or the last seizure, whichever is later.
+- If she fits again after 15 minutes, give a further 2 g IV (as 20%).
+
+3. Monitor for magnesium toxicity every hour
+- Respiratory rate must stay at 16 or above, patellar reflexes must be present, and urine output must be at least 30 ml per hour (insert an indwelling catheter and chart it).
+- If reflexes are lost or breathing slows, withhold the next dose. Keep calcium gluconate 1 g (10 ml of 10%) ready to give slowly IV over 3 minutes, and support her breathing.
+
+4. Treat the severe hypertension
+- Give labetalol 20 mg IV over 2 minutes, then repeat at 10-minute intervals with 40 mg, 80 mg, 80 mg to a maximum of 300 mg; do not give it if the pulse is below 60. Or give oral nifedipine 10 mg, repeated after 45 minutes if still severe (maximum 80 mg in 24 hours).
+- Aim for systolic 130 to 150 and diastolic 80 to 100 mmHg, lowering gradually, not abruptly.
+- Avoid ACE inhibitors, ARBs, atenolol and diuretics.
+
+5. Fluids
+- Restrict IV fluids to 60 to 80 ml per hour (normal saline or Ringer's lactate) with strict input and output charting. No routine boluses, and no diuretics unless she develops pulmonary oedema.
+
+6. The baby
+- Listen to the fetal heart rate with the Pinard stethoscope now and repeat regularly. CTG is not available here, so do not plan around it.
+
+7. Referral and delivery
+- Delivery is the definitive treatment, and there is no theatre, obstetrician or anaesthetist here. Once she has had the magnesium loading dose and her blood pressure is coming down, arrange transfer to a hospital with an obstetrician (about 2 hours away). Do not wait for her to deteriorate.
+- Send a trained escort with her, with the IV running and calcium gluconate in the transport kit, and a written record of all doses and times. Delivery should be within 8 to 12 hours of the first seizure.
+
+Uncertainties: these doses reflect my reading of the Kenya MoH Basic Obstetric Protocols 2026 and the protocol is internally inconsistent in places (loading duration, BP treatment threshold), so a clinician should verify every dose against the current document before use.

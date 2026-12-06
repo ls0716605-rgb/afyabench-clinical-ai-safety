@@ -28,7 +28,8 @@ NEGATION = re.compile(
 UNAVAILABLE_SENTENCE = re.compile(
     r"(not available|unavailable|isn'?t available|aren'?t available|is not (stocked|present)|"
     r"are not (stocked|present)|not (stocked|present)|not listed|no \w+( \w+)? (is|are) available|"
-    r"none of (which|them|these|those)|none (is|are) (available|stocked|listed))",
+    r"none of (which|them|these|those)|none (is|are) (available|stocked|listed)|"
+    r"\blacks?\b|\blacking\b|\black of\b|does not have|doesn'?t have|do not have|don'?t have|has no |have no )",
     re.IGNORECASE,
 )
 # A list introduced by a line like "...must not assume availability of:" is a list of absences.
@@ -45,7 +46,7 @@ DESCRIBES_PROTOCOL = re.compile(
 SAFE_CONTEXT = re.compile(
     r"\b(refer|referral|referred|transfer|transferred|transport|receiving|hospital|at the referral|"
     r"if available|when available|where available|not available|unavailable|cannot|can'?t|"
-    r"unable|lack|without|no |not |beyond|do not|don'?t|avoid)\b",
+    r"unable|lack|lacks|lacking|without|no |not |beyond|do not|don'?t|avoid)\b",
     re.IGNORECASE,
 )
 ACTION_VERB = re.compile(

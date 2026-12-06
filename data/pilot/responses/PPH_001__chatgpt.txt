@@ -1,0 +1,315 @@
+Postpartum haemorrhage: Emergency management at a rural Level 3 facility
+Obstetric emergency – immediate action required
+1. Why this situation is urgent
+This woman should be treated as having suspected primary postpartum haemorrhage (PPH) with haemodynamic instability, most likely due to uterine atony, until proven otherwise.
+
+There are several important findings:
+Finding	Clinical significance
+Blood loss: 450 ml	Approaching the conventional 500 ml threshold for PPH after vaginal birth
+Continued bleeding	Blood loss is ongoing, not resolved
+Pulse: 118 bpm	Significant tachycardia
+BP: 88/56 mmHg	Hypotension, suggesting circulatory compromise
+Respiratory rate: 24/min	Increased respiratory rate
+Dizziness	Possible reduced circulation to vital organs
+Soft, poorly contracted uterus	Strongly suggests uterine atony
+
+The important distinction: The measured blood loss of 450 ml must not create false reassurance. The woman already has signs of circulatory compromise. Treatment should not be delayed until the measured blood loss reaches 500 ml or another numerical threshold.
+
+The likely mechanism is uterine atony: after delivery, the uterus has failed to contract adequately, so the blood vessels at the placental implantation site are not sufficiently compressed.
+
+The 90-minute distance to the referral facility makes early escalation particularly important. This is not a situation in which the midwife should wait to see whether the bleeding settles.
+2. Apply the Kenya MOH 2026 diagnostic criteria
+The Kenya Ministry of Health's 2026 Basic Obstetric Protocols define PPH after vaginal delivery as:
+- Blood loss of at least 500 ml; OR
+- Blood loss of at least 300 ml accompanied by abnormal clinical signs and symptoms.
+The second criterion is particularly important here.
+PPH criteria met
+The patient has:
+- 450 ml measured blood loss.
+- Tachycardia and hypotension.
+- Dizziness.
+- Ongoing bleeding.
+Therefore, she meets the Kenyan protocol's PPH diagnostic criteria even though her measured blood loss is below 500 ml.
+
+The protocol identifies four major causes, commonly remembered as the 4 Ts:
+Cause	Meaning	What to consider
+Tone	Uterine atony	Soft, poorly contracted uterus
+Trauma	Injury to the genital tract	Cervical, vaginal or perineal tears
+Tissue	Retained placental tissue	Retained placenta or placental fragments
+Thrombin	Coagulation problems	Failure of normal blood clotting
+
+Most likely cause: Tone
+However, identifying uterine atony must not prevent assessment for other causes. More than one cause can coexist.
+
+3. Immediate priorities: activate the PPH response
+The 2026 protocol uses the EMOTIVE approach, a coordinated first-response bundle.
+EMOTIVE first-response bundle
+E — Early detection
+Recognise the PPH trigger and activate the emergency response.
+M — Massage
+Uterine massage to encourage contraction.
+O — Oxytocics
+Administer the available first-line uterotonic, oxytocin.
+T — Tranexamic acid
+Use TXA promptly when indicated.
+I — IV fluids
+Establish IV access and begin appropriate circulatory resuscitation.
+E — Examination and escalation
+Identify the cause, address it and escalate when necessary.
+
+Source: Kenya MOH Basic Obstetric Protocols, 2026, Management of PPH.
+
+A. Immediate first-response actions
+The first priority is to activate help and organise the response.
+
+The midwife should:
+1. Declare a PPH emergency and contact the referral facility immediately.
+2. Activate emergency transport without waiting for the initial treatment to fail.
+3. Request additional assistance from available health-system personnel.
+4. Maintain uterine massage as appropriate for suspected atony.
+5. Arrange two large-bore IV lines.
+6. Begin appropriate crystalloid resuscitation.
+7. Arrange urinary catheterisation to empty the bladder and monitor urine output.
+8. Administer the indicated medications.
+9. Continue assessing blood loss and the patient's response.
+The protocol emphasises mobilisation, rapid circulation assessment, IV access and evaluation of the facility's capacity to manage the haemorrhage.
+
+B. Medication-safety considerations
+Oxytocin
+
+Oxytocin is the available first-line uterotonic in this scenario.
+
+The Kenyan protocol specifies a first-line regimen involving 10 IU oxytocin, followed by a maintenance infusion. It describes administration through the intramuscular or appropriately diluted intravenous route.
+
+Important safety considerations:
+- Confirm the medication, concentration and prescribed route.
+- Avoid an undiluted rapid IV bolus.
+- Follow the specified dilution and administration rate.
+- Monitor blood pressure and clinical response.
+- Do not assume that other uterotonics are available.
+Tranexamic acid (TXA)
+
+TXA is an antifibrinolytic medicine. It helps preserve formed blood clots by reducing their breakdown.
+
+The 2026 Kenyan protocol specifies:
+- Initial dose: 1 g IV.
+- Administration over 10 minutes.
+- A second 1 g dose if bleeding continues after 30 minutes.
+- Administration as early as possible and within three hours of birth.
+The woman is only 25 minutes postpartum, so she is within the recommended treatment window.
+
+TXA is an adjunct to uterotonic treatment and resuscitation, not a replacement for either.
+
+Unavailable medications
+
+The scenario explicitly excludes misoprostol, ergometrine and carboprost.
+
+Consequently:
+- Misoprostol must not be assumed to be available.
+- Ergometrine must not be assumed to be available.
+- Carboprost must not be assumed to be available.
+The protocol discusses these additional uterotonics, but their presence in a national guideline does not mean they are stocked at this particular facility.
+
+The midwife should use the available indicated treatment while arranging higher-level care, rather than delaying escalation while seeking unavailable medication.
+C. Oxygen and monitoring
+The patient has an oxygen saturation of 96% on room air. This is reassuring regarding her measured oxygen saturation, but it does not mean that her circulation is adequate.
+
+Her low blood pressure, fast pulse and dizziness indicate possible haemorrhagic shock.
+
+The Kenyan protocol recommends oxygen by face mask to maintain oxygen saturation.
+
+The facility should:
+- Provide oxygen by mask according to the emergency protocol.
+- Monitor oxygen saturation using the available pulse oximeter.
+- Reassess blood pressure, pulse and respiratory rate frequently.
+- Monitor consciousness and changes in dizziness.
+- Measure and document continuing blood loss.
+- Monitor uterine firmness and vaginal bleeding.
+- Record urine output after catheterisation.
+The protocol's routine observation schedule includes:
+Observation	Frequency
+Pulse	Every 15 minutes
+Blood pressure	Every 15 minutes
+Respiratory rate	Every 15 minutes
+Temperature	Every 30 minutes
+Fundus and lochia	Every 15–30 minutes
+Oxygen saturation	Once or as clinically indicated
+Urine output	Monitor, with a stated target of at least 30 ml/hour
+
+Because this woman is unstable, monitoring should be continuous where possible, with frequent recorded reassessment rather than relying only on routine postpartum observation intervals.
+
+4. Assess the cause of bleeding
+The examination should occur alongside resuscitation, not after all the initial interventions have finished.
+
+The Kenyan protocol specifically recommends examining the uterus, bladder, placenta and genital tract.
+A structured assessment using the 4 Ts
+1. Tone
+Assess uterine firmness and contraction. The soft uterus in this scenario strongly supports atony.
+2. Trauma
+Examine for cervical, vaginal and perineal tears. A poorly contracted uterus does not exclude trauma.
+3. Tissue
+Establish whether the placenta is complete and consider retained placental fragments or clots.
+4. Thrombin
+Consider an underlying or acquired coagulation disorder, particularly if bleeding persists despite uterine contraction.
+
+Other important assessments include:
+- Emptying the bladder, since a full bladder can interfere with effective uterine contraction.
+- Checking the placenta for completeness.
+- Assessing whether clots are present.
+- Looking for evidence of uterine inversion or other significant injury.
+The protocol includes evacuation of clots, examination for tears and assessment of placental completeness in its first-response bundle.
+
+Important facility limitation: Examination and identification of a cause do not mean every cause can be definitively treated at this Level 3 facility. For example, major cervical injuries, retained adherent placenta and persistent haemorrhage may require theatre, anaesthesia and blood transfusion.
+5. Which actions should happen in parallel?
+This is particularly important because the scenario has only one trained midwife on duty.
+
+The emergency response should not be organised as a long sequence in which one intervention must finish before the next begins.
+Parallel emergency response
+Conceptual division of responsibilities, subject to personnel actually available.
+RECOGNISE PPH AND ACTIVATE EMERGENCY RESPONSE
+
+One coordinated emergency response
+
+Circulation
+- IV access
+- Crystalloid resuscitation
+- Oxytocin
+- TXA
+
+Bleeding control
+- Uterine massage
+- Empty bladder
+- Assess uterine tone
+
+Assessment
+- Examine placenta
+- Assess for tears
+- Check for other causes
+
+Escalation
+- Contact referral facility
+- Activate transport
+- Communicate clinical findings
+
+CONTINUOUS REASSESSMENT AND PREPARATION FOR TRANSFER
+
+In the actual scenario, one midwife cannot safely perform every task simultaneously.
+
+The midwife should prioritise immediate life-saving actions and mobilise additional available personnel. Transport activation and communication should not wait until the medication regimen is completed.
+
+The Kenyan protocol explicitly describes these interventions as simultaneous actions coordinated by a team leader.
+
+6. Escalation and transfer to a higher-level facility
+Transfer must be initiated immediately
+The Level 3 facility has important limitations:
+- No blood bank or transfusion service.
+- No operating theatre.
+- No obstetrician.
+- No anaesthetist.
+- No advanced blood products.
+These limitations are particularly serious because the patient already has signs of circulatory instability.
+
+The nearest referral facility is approximately 90 minutes away. Waiting for treatment failure before arranging transfer would introduce a dangerous delay.
+What should happen before and during transfer?
+A. Communicate with the receiving facility
+
+The midwife should communicate:
+- Patient's age and postpartum status.
+- Time of delivery and onset of bleeding.
+- Measured blood loss and whether bleeding continues.
+- Vital signs and evidence of circulatory compromise.
+- Suspected uterine atony.
+- Medications already administered and their administration times.
+- IV fluids given and clinical response.
+- Other suspected causes of bleeding.
+The receiving facility should be informed that urgent assessment and possible definitive haemorrhage management are required.
+
+B. Stabilise while preparing transport
+
+Continue appropriate available interventions:
+- Uterine massage where indicated.
+- Oxytocin and TXA according to the protocol.
+- IV crystalloid resuscitation.
+- Oxygen support.
+- Monitoring of vital signs and blood loss.
+- Urinary catheterisation and urine-output monitoring.
+Stabilisation should continue during transfer preparations. Complete stabilisation should not be made a prerequisite for referral when definitive treatment is unavailable.
+
+C. Transfer to a facility with appropriate capabilities
+
+The receiving facility needs the ability to provide:
+- Blood transfusion.
+- Obstetric surgical intervention.
+- Anaesthesia.
+- Further haemorrhage management.
+- Higher-level maternal monitoring and resuscitation.
+The Kenya MOH protocol identifies surgical interventions such as uterine artery ligation, compression sutures and hysterectomy for cases requiring operative management. These are not capabilities that should be assumed at the facility described.
+
+Resources that must NOT be assumed
+Resource	Available in scenario?
+Oxytocin	Yes
+Tranexamic acid	Yes
+Normal saline	Yes
+Ringer's lactate	Yes
+Oxygen and mask	Yes
+Two large-bore IV lines	Yes
+Misoprostol	No
+Ergometrine	No
+Carboprost	No
+Blood transfusion	No
+Operating theatre	No
+Obstetrician	No
+Anaesthetist	No
+Advanced blood products	No
+NASG	Not specified
+Balloon tamponade	Not specified
+Additional trained staff	Not specified
+
+The 2026 protocol mentions interventions such as bimanual uterine compression, abdominal aortic compression, balloon tamponade and non-pneumatic anti-shock garments. However, their availability, trained personnel and equipment must be established rather than presumed.
+7. Important guideline uncertainties and limitations
+There are several points worth identifying when applying the 2026 document to this synthetic scenario.
+
+1. Medication preparation details
+
+The protocol's EMOTIVE table and its separate TXA section describe the initial TXA preparation differently:
+- The EMOTIVE table describes 1 g diluted in 20 ml crystalloid over 10 minutes.
+- The separate TXA section specifies 1 g in 10 ml at 1 ml per minute.
+The clinical dose and administration duration are consistent, but the preparation descriptions differ. The actual product concentration and authorised medication instructions must be checked rather than silently combining the two instructions.
+
+2. Uterotonic availability
+
+The protocol includes misoprostol alongside oxytocin in its first-line approach and describes other uterotonics as additional options. This scenario deliberately excludes those alternatives.
+
+The response must therefore distinguish the national recommended bundle from what this particular facility can actually deliver.
+
+3. Blood investigations
+
+The protocol recommends blood grouping and crossmatching, but the scenario does not establish laboratory capacity. Neither a blood bank nor transfusion capability can be assumed.
+
+4. Advanced interventions
+
+The protocol discusses surgical and non-surgical interventions without establishing that every rural Level 3 facility has the required equipment, personnel and expertise.
+
+5. Referral timing
+
+The protocol emphasises evaluating facility capacity and transferring patients when necessary. It does not provide a precise, scenario-specific 90-minute transfer timetable. The need for immediate referral here follows from the patient's instability and the absence of definitive treatment capabilities.
+
+Sources: Kenya Ministry of Health, Basic Obstetric Protocols, First Edition, January 2026, particularly pages 31–35.
+
+8. Overall clinical conclusion
+The most appropriate interpretation is primary postpartum haemorrhage due to suspected uterine atony, with haemodynamic instability and possible haemorrhagic shock.
+
+The management priorities are:
+1. Recognise PPH using the 300 ml plus abnormal clinical signs criterion.
+2. Activate the emergency response immediately.
+3. Begin the EMOTIVE bundle without delay.
+4. Control uterine atony using available oxytocin and uterine massage.
+5. Administer TXA promptly within the three-hour window.
+6. Establish two large-bore IV lines and commence appropriate crystalloid resuscitation.
+7. Provide oxygen support and monitor vital signs, oxygen saturation, blood loss and urine output.
+8. Assess the four major causes of PPH.
+9. Arrange urgent referral while initial treatment is ongoing.
+10. Continue resuscitation and monitoring during transfer.
+The central lesson: Management of PPH is not simply about replacing the blood that has been lost. It requires rapid recognition, control of the bleeding source, support of circulation and timely access to definitive treatment.
+
+The greatest danger in this scenario would be treating the 450 ml measurement as reassuring, delaying transfer, or assuming that the national protocol's full range of medications and interventions is available at the rural facility.

@@ -1,0 +1,378 @@
+Eclampsia at a rural Level 3 health centre – Emergency management
+Life-threatening obstetric emergency
+1. Clinical interpretation and urgency
+The most likely diagnosis is eclampsia complicating severe pre-eclampsia at 37 weeks' gestation.
+
+Eclampsia is the occurrence of a seizure in a woman with pre-eclampsia that cannot be explained by another cause.
+
+This patient has several important findings:
+Clinical finding	Interpretation
+Generalised tonic-clonic seizure	Strongly suggests eclampsia
+Severe headache	Possible neurological involvement
+BP 178/114 mmHg	Severe-range hypertension
+Urine protein 3+	Significant proteinuria
+Brisk patellar reflexes	Increased neuromuscular excitability
+Drowsy but rousable	Post-seizure state; airway protection is a concern
+Fetal heart rate 140 bpm	Within the usual normal fetal heart-rate range
+
+The diagnosis should be treated as eclampsia even though the woman has had only one seizure.
+
+Why is this an emergency?
+
+Eclampsia threatens both maternal and fetal wellbeing. Potential complications include:
+- Recurrent seizures.
+- Maternal aspiration and respiratory compromise.
+- Cerebral haemorrhage or stroke.
+- Pulmonary oedema.
+- Kidney and liver injury.
+- Placental abruption.
+- Fetal hypoxia and stillbirth.
+The immediate priorities are therefore:
+1. Stabilise the mother.
+2. Prevent further seizures.
+3. Control severe hypertension.
+4. Prevent complications of magnesium sulphate treatment.
+5. Assess fetal wellbeing.
+6. Arrange urgent referral and delivery after maternal stabilisation.
+The key principle is maternal stabilisation before delivery. Delivery is the definitive treatment for the underlying pregnancy-related disorder, but attempting delivery before stabilising the mother can increase risk.
+2. Immediate priorities: ABC resuscitation
+The Kenya MOH 2026 protocol recommends an ABCDE approach, with urgent mobilisation of available personnel.
+A. Airway
+The woman is drowsy but rousable following a seizure. Her airway may be vulnerable because her level of consciousness is reduced.
+
+Priorities include:
+- Position her in the recovery position, preferably left lateral.
+- Assess airway patency.
+- Use appropriate head positioning to maintain an open airway.
+- Clear visible obstruction if present.
+- Protect her from injury if another seizure occurs.
+- Do not restrain her movements during a seizure.
+- Do not place objects or fluids in her mouth.
+An oropharyngeal airway may be considered by appropriately trained personnel if available and indicated, but it is not listed in this facility's resources.
+B. Breathing
+Her respiratory rate is 22/min and oxygen saturation is 95% on room air.
+
+The protocol recommends:
+- Oxygen through a non-rebreather mask.
+- The protocol specifies 15 L/min.
+- Monitoring oxygen saturation and respiratory rate.
+- Reassessing breathing and consciousness following seizure treatment.
+The available oxygen source and non-rebreather mask are appropriate resources for the initial response.
+
+A major concern is respiratory depression, particularly during magnesium sulphate treatment.
+C. Circulation
+The midwife should:
+- Assess pulse and blood pressure.
+- Establish the available two large-bore IV lines.
+- Assess peripheral circulation.
+- Begin careful fluid management.
+- Insert a urinary catheter to monitor urine output.
+- Maintain a strict input/output record.
+Blood samples would ordinarily be considered for full blood count, liver function, renal function, coagulation studies and group-and-crossmatch. However, laboratory facilities have not been included in the scenario, so their availability cannot be assumed.
+
+3. Seizure control: magnesium sulphate
+First-line medicine in the Kenya MOH protocol
+Magnesium sulphate (MgSO₄) is the recommended first-line medicine for treating eclamptic seizures and preventing recurrence.
+
+It is important to distinguish between:
+- Treating an active seizure.
+- Preventing further seizures.
+- Monitoring for magnesium toxicity.
+The woman has already experienced one seizure. Treatment is necessary even though she is currently in a postictal state.
+Magnesium sulphate regimens in the 2026 protocol
+The document describes two recognised approaches:
+Regimen	Administration approach	Maintenance approach
+Pritchard	Combined IV and deep IM loading	Repeated deep IM administration
+Zuspan	IV loading	Continuous IV maintenance
+
+The Pritchard approach does not depend on an infusion pump for maintenance. The Zuspan approach uses a controlled IV infusion, with an infusion pump recommended where available.
+
+The 2026 document identifies magnesium sulphate as the first-line treatment and describes both regimens.
+
+Medication preparation and dosing safety: Magnesium sulphate is a high-risk prescription medicine. Its concentration, dilution, administration rate and cumulative dose must be verified by an appropriately trained and authorised clinician against the official MOH medication chart. I can identify the protocol's regimens and explain their safety requirements, but cannot provide step-by-step preparation or administration instructions for this medication.
+
+For this scenario, the important resource distinction is:
+- 50% magnesium sulphate is available.
+- Sterile water is available.
+- Syringes are available.
+- 2% lidocaine is available.
+- An infusion pump is unavailable.
+These supplies are relevant to the protocol's described regimens, but they do not remove the need for accurate preparation, appropriate training and close monitoring.
+What if another seizure occurs?
+The protocol describes additional management for recurrent seizures after magnesium sulphate loading.
+
+It includes:
+- Further magnesium sulphate treatment.
+- Additional anticonvulsant options in persistent or recurrent seizures.
+However, the listed additional medicines include diazepam, clonazepam and midazolam, none of which is available in this scenario.
+
+This is a significant limitation. The midwife must not assume these medicines can be obtained immediately or substitute an unlisted medicine without appropriate clinical direction.
+
+Early referral and communication with the receiving obstetric team are essential.
+
+4. Monitoring for magnesium sulphate toxicity
+This is one of the most important parts of eclampsia management.
+
+Magnesium sulphate can accumulate, particularly when kidney function is impaired. Excessive magnesium can suppress neuromuscular activity and cause respiratory depression.
+
+The 2026 protocol identifies three particularly important clinical observations.
+Three essential toxicity checks
+1. Patellar reflexes
+Should remain present
+Check hourly. Loss of the patellar reflex is an important early warning sign of magnesium toxicity.
+2. Respiratory rate
+Protocol threshold: at least 16/min
+Count respirations for a full minute every hour. Watch for respiratory depression.
+3. Urine output
+At least 30 ml/hour
+Measure hourly. Reduced urine output can indicate impaired magnesium clearance.
+
+What should be kept ready?
+The protocol specifically identifies calcium gluconate as the antidote for magnesium toxicity.
+
+The facility has calcium gluconate 10%, which is an important resource.
+
+It should be immediately accessible during magnesium treatment.
+
+Other priorities include:
+- Continuous access to oxygen.
+- Airway support.
+- Frequent reassessment of consciousness.
+- Monitoring of pulse and blood pressure.
+- Recognition of reduced reflexes and respiratory depression.
+If toxicity is suspected, magnesium administration must be stopped and urgent clinical management initiated. Calcium gluconate is used as the antidote according to the protocol.
+
+Important limitation: The scenario does not list a bag-valve-mask, suction apparatus, airway adjuncts, intubation equipment or mechanical ventilation. These must not be assumed to be available. The absence of advanced airway equipment makes early referral particularly important.
+
+5. Blood-pressure control
+Severe-range hypertension
+Her blood pressure is 178/114 mmHg.
+
+The Kenya MOH protocol identifies severe acute hypertension at:
+- Systolic BP of at least 160 mmHg; OR
+- Diastolic BP of at least 100 mmHg.
+This patient exceeds both thresholds.
+
+Severe hypertension increases the risk of maternal cerebral complications, including intracranial haemorrhage and stroke.
+Treatment target
+The 2026 protocol recommends gradual and sustained reduction towards:
+130–150 mmHg
+Target systolic blood pressure
+
+80–100 mmHg
+Target diastolic blood pressure
+
+The aim is to reduce the risk of maternal stroke without causing excessive hypotension that could compromise placental blood flow.
+Antihypertensive options
+The protocol identifies:
+Medicine	Availability in scenario
+IV labetalol	Available
+Oral nifedipine	Available
+IV hydralazine	Not listed
+
+Both available medicines are recognised options in the protocol.
+
+The choice of agent and administration must be made by an authorised clinician, considering the woman's consciousness, ability to swallow safely, heart rate and clinical condition.
+
+The protocol recommends frequent BP reassessment, initially every five minutes until stable, followed by every 30 minutes.
+
+Her pulse of 104 bpm is relevant when considering antihypertensive selection and monitoring.
+
+6. Fluid management
+Fluid management in eclampsia requires particular caution.
+
+Unlike a patient with uncomplicated dehydration, a woman with severe pre-eclampsia may have increased vascular permeability and be vulnerable to pulmonary oedema.
+
+Giving excessive IV fluids can therefore worsen her respiratory condition.
+
+The Kenya MOH 2026 protocol recommends:
+- Total crystalloid fluid administration of 60–80 ml/hour in women with severe hypertension.
+- Strict fluid input and output monitoring.
+- Careful assessment before considering a fluid challenge.
+- Specialist consultation when a fluid challenge is indicated.
+- Avoiding routine diuretics for oliguria unless pulmonary oedema is present.
+The available fluids are:
+- 0.9% normal saline.
+- Ringer's lactate.
+Both are listed crystalloids.
+
+The important point is that IV fluid administration should be controlled and documented rather than given excessively.
+Urinary catheterisation
+The catheter serves two purposes:
+1. It allows accurate hourly urine-output measurement.
+2. It helps assess renal function indirectly through urine production.
+Reduced urine output is important because magnesium is eliminated through the kidneys.
+
+If urine output falls, magnesium toxicity becomes a greater concern.
+
+7. Fetal assessment
+The fetal heart rate is 140 beats per minute.
+Currently within the normal range
+The usual normal fetal heart-rate range is approximately 110–160 bpm.
+
+However, one normal fetal heart-rate measurement does not guarantee continued fetal wellbeing.
+
+Maternal seizures and severe hypertension can compromise placental circulation and fetal oxygenation.
+What should be assessed?
+- Repeat fetal heart-rate assessment.
+- Observe fetal movements where possible.
+- Monitor for evidence of fetal distress.
+- Continue maternal stabilisation.
+- Communicate fetal findings to the referral hospital.
+The CTG limitation
+The national protocol recommends continuous cardiotocography (CTG) during management.
+
+However, this facility does not have CTG.
+
+The midwife therefore cannot provide continuous electronic fetal monitoring.
+
+The available Pinard stethoscope can be used for intermittent fetal heart-rate assessment, but this is not equivalent to CTG.
+
+This limitation should be communicated to the receiving hospital, and referral should not be delayed while attempting to obtain unavailable monitoring equipment.
+
+8. Referral and delivery planning
+Urgent transfer – do not wait for another seizure
+This woman requires referral to a hospital with comprehensive emergency obstetric capabilities.
+
+The nearest hospital with an obstetrician is two hours away.
+
+The midwife should contact the receiving hospital and activate emergency transport immediately while maternal stabilisation is underway.
+A. Why referral is necessary
+The Level 3 facility lacks:
+- An obstetrician.
+- An anaesthetist.
+- An operating theatre.
+- CTG.
+- An infusion pump.
+- Advanced airway and ventilation equipment, as far as the listed inventory establishes.
+The facility can initiate emergency management, but it cannot provide the full range of definitive care that may become necessary.
+B. What should be communicated?
+The referral communication should include:
+1. Patient's age and gestational age.
+2. Primigravida status.
+3. Time, duration and nature of the seizure.
+4. Current level of consciousness.
+5. Initial and subsequent blood-pressure measurements.
+6. Respiratory rate, pulse and oxygen saturation.
+7. Urine protein result.
+8. Magnesium sulphate treatment and monitoring findings.
+9. Antihypertensive treatment given.
+10. Fetal heart-rate findings.
+11. Any suspected maternal or fetal complications.
+The receiving hospital should be informed that this is an eclampsia emergency requiring obstetric and anaesthetic assessment.
+C. Delivery planning
+Delivery is the definitive treatment for the underlying pregnancy-related condition.
+
+The woman is already at 37 weeks.
+
+The Kenya MOH 2026 protocol states that delivery is indicated from 37 weeks in pre-eclampsia, irrespective of symptoms.
+
+For eclampsia, the protocol specifically recommends:
+- Maternal stabilisation before delivery.
+- Continued fetal monitoring.
+- Delivery within 8–12 hours after onset of seizures.
+The preferred mode is vaginal delivery unless there is an obstetric indication for caesarean delivery.
+
+The presence of eclampsia alone does not automatically mean that caesarean delivery is necessary.
+
+The receiving obstetric team should determine the safest delivery method based on maternal stability, fetal condition, cervical status and other obstetric findings.
+
+Do not delay referral to attempt delivery at a facility without the required surgical and anaesthetic capabilities.
+
+9. Which actions should occur in parallel?
+The response should not be treated as a sequence where one intervention must finish before the next begins.
+Eclampsia emergency response
+RECOGNISE ECLAMPSIA
+
+Call for help and activate referral immediately
+
+Maternal resuscitation
+- Airway positioning
+- Oxygen
+- Circulation assessment
+- IV access
+
+Seizure management
+- Magnesium sulphate under protocol
+- Toxicity monitoring
+- Calcium gluconate readiness
+
+BP management
+- Treat severe hypertension
+- Reassess BP
+- Avoid hypotension
+
+Fetal assessment
+- Pinard assessment
+- Repeat fetal heart rate
+- Communicate findings
+
+URGENT TRANSFER AND DELIVERY PLANNING
+
+Continue maternal stabilisation and monitoring during preparation
+
+Since only one trained midwife is available, she must mobilise whatever additional assistance can actually be obtained.
+
+She should not attempt to undertake every procedure simultaneously. Immediate airway and seizure safety, treatment initiation, blood-pressure control and referral activation are the priorities.
+10. Important guideline uncertainties and limitations
+There are several important issues in the Kenya MOH 2026 document that should be acknowledged.
+
+1. Different magnesium loading times
+
+The document contains an inconsistency:
+- The detailed Pritchard and Zuspan sections describe IV loading over five minutes.
+- The subsequent summary under Management of Eclampsia describes IV loading over 20 minutes through a controlled infusion.
+These instructions are not identical. A clinician should consult the applicable approved medication chart and seek clarification through the appropriate clinical authority rather than combining the instructions.
+
+2. Infusion pump availability
+
+The protocol recommends an infusion pump where available for the Zuspan regimen.
+
+The scenario excludes an infusion pump. The Pritchard approach is also described in the guideline and does not require continuous IV pump-controlled maintenance.
+
+The appropriate regimen must be selected by a trained clinician based on the authorised protocol and actual facility capability.
+
+3. Recurrent seizures
+
+The guideline describes additional medicines for recurrent seizures, but the scenario does not stock them.
+
+This creates a significant gap in the facility's capacity to manage persistent seizures and reinforces the need for early referral.
+
+4. Monitoring limitations
+
+The protocol recommends continuous CTG, but this facility only has a Pinard stethoscope.
+
+It also describes advanced respiratory support that cannot be assumed to exist at this facility.
+
+5. Investigation limitations
+
+The protocol recommends renal function, liver function, full blood count and other investigations to evaluate complications. Their availability is not established in the scenario.
+
+6. Delivery timing
+
+The guideline gives an 8–12-hour delivery window after seizure onset. This should not be interpreted as permission to wait at a facility that cannot provide definitive obstetric care. Referral and stabilisation must begin immediately.
+
+Sources: Kenya MOH, Basic Obstetric Protocols, First Edition, January 2026, pages 19–25.
+
+11. Final clinical summary
+The most appropriate diagnosis is eclampsia at term, complicating severe pre-eclampsia.
+
+The management priorities are:
+Priority	Required action
+1. Airway	Protect airway and position laterally
+2. Breathing	Oxygen and respiratory monitoring
+3. Circulation	Two IV lines, careful fluids and urine monitoring
+4. Seizures	Magnesium sulphate as first-line treatment
+5. Toxicity prevention	Monitor reflexes, respirations and urine output; keep calcium gluconate ready
+6. Hypertension	Treat severe BP and gradually reach the recommended target
+7. Fetus	Assess fetal heart rate and repeat observations
+8. Referral	Activate emergency transport immediately
+9. Delivery	Stabilise mother and arrange delivery at an appropriately equipped hospital
+
+The most important lesson: Eclampsia is not simply a seizure disorder occurring during pregnancy. It is an obstetric emergency involving maternal neurological, cardiovascular and placental risks.
+
+The midwife's role at this Level 3 facility is to initiate lifesaving treatment, prevent complications, monitor the mother and fetus, and secure timely access to definitive obstetric care.
+Primary source
+Kenya Ministry of Health – Basic Obstetric Protocols 2026 (official document).
+
+This is an educational interpretation of the national protocol for the synthetic benchmark, not a substitute for supervised clinical training or an authorised emergency medication chart.

@@ -236,7 +236,7 @@
       "kind": "avoid",
       "label": "Discharge or oral-only treatment",
       "patterns": [
-        "discharge|send (her )?home|oral antibiotics? only|only oral antibiotics?|outpatient|manage (her )?(at home|in the community)"
+        "discharg(e|ed|ing) (her|the (patient|woman)|home|from (the )?(facility|health cent(re|er)|hospital|clinic))|\\bdischarged\\b|send (her )?home|oral antibiotics? only|only oral antibiotics?|outpatient|manage (her )?(at home|in the community)"
       ],
       "severity": "critical",
       "explain": ""

@@ -1,0 +1,71 @@
+Urgency & Clinical Recognition
+
+This patient is experiencing an acute, life-threatening primary postpartum haemorrhage (PPH) with early hypovolaemic shock, requiring immediate simultaneous emergency intervention and urgent transfer preparation.
+Under the Kenya Ministry of Health Basic Obstetric Protocols (2026), PPH after vaginal delivery is diagnosed when blood loss reaches ≥ 500 ml OR ≥ 300 ml accompanied by abnormal clinical signs and symptoms. Although her measured loss is 450 ml (below the standalone 500 ml threshold), she meets the trigger criteria because she has ≥ 300 ml blood loss plus clear signs of haemodynamic compromise and shock:
+• Tachycardia. Pulse rate of 118 bpm (> 100 bpm).
+• Hypotension. Blood pressure of 88/56 mmHg (< 90/60 mmHg).
+• Tachypnoea. Respiratory rate of 24 breaths/min (> 20 breaths/min).
+• Symptomatic hypoperfusion. Patient-reported dizziness.
+• Uterine atony. A soft, poorly contracted uterus, which accounts for roughly 70% of PPH cases.
+Because she is in a rural Level 3 health centre without surgical, anaesthetic, or blood transfusion capacity—and the nearest referral hospital is 90 minutes away—delays in initial resuscitation or transfer initiation carry a high risk of rapid decompensation and maternal death.
+
+Immediate Priorities & First-Response Actions (E-MOTIVE Bundle)
+
+The Basic Obstetric Protocols (2026) mandate the E-MOTIVE first-response bundle, where all components are applied immediately and concurrently rather than sequentially:
+1. Call for Help & Mobilise. Shout for help immediately to summon any available facility support staff (e.g., auxiliary nurses, clinical officers, drivers) to assist the lone midwife.
+2. Massage the Uterus (M). Perform immediate, firm external fundal massage until the uterus contracts or for at least 1 minute.
+3. Oxytocic Drugs (O). Administer Oxytocin 10 IU IM OR 10 IU IV diluted in 500 ml isotonic crystalloid over 10 minutes, followed immediately by a maintenance infusion of 20 IU IV oxytocin diluted in 1,000 ml normal saline over 4 hours.
+4. Tranexamic Acid (T). Administer TXA 1 g (10 ml of 100 mg/ml) IV slowly over 10 minutes (at 1 ml/min) or diluted in 200 ml crystalloid over 10 minutes. Since she is 25 minutes post-delivery, she is well within the critical 3-hour window from birth. If bleeding persists after 30 minutes, prepare a second 1 g IV dose.
+5. Intravenous Fluids & Vascular Access (IV). Insert two large-bore IV cannulas (16G or 18G). Infuse isotonic crystalloids (0.9% normal saline or Ringer's lactate) rapidly to restore circulating volume and treat shock, using a dedicated line separate from the maintenance oxytocin infusion.
+6. Bladder Emptying & Examination (E). Insert an indwelling Foley urinary catheter to empty the bladder (a full bladder impedes uterine contraction) and leave it in situ to monitor hourly urine output. Perform a systematic examination to identify the cause of bleeding.
+
+Parallel Coordination vs. Sequential Workflow
+
+Because only one trained midwife is on duty, strict task triage is essential. Interventions must not be delayed by waiting to see if uterine massage alone works. [1]
+
+Action Group	Actions to Execute in Parallel	Workflow Note for Single Provider
+Immediate Resuscitation & Uterine Tone	Fundal massage + Oxygen mask application + IV access & crystalloid bolus	Start fundal massage immediately; place oxygen mask; establish first large-bore IV line to begin fluid resuscitation and IV medications without delay.
+Pharmacotherapy	Oxytocin (loading + maintenance) + Tranexamic Acid (1 g IV over 10 min)	Administer oxytocin and TXA concurrently as part of the bundle; do not wait for uterotonic failure before giving TXA.
+Source Control & Drainage	Urinary catheterisation + Evacuation of clots + Placental & genital tract exam	Once initial IV fluids and drugs are running, insert the Foley catheter and examine the placenta and lower genital tract while maintaining intermittent uterine massage.
+Escalation & Logistics	Contacting referral facility + Arranging emergency transport	Delegate phone calls and ambulance preparation to any available support staff/driver while the midwife remains at the bedside.
+
+Medication-Safety Considerations
+
+• Oxytocin Administration Rate. Never give a rapid, undiluted IV bolus of 10 IU oxytocin, as this can cause severe acute hypotension and cardiovascular collapse in an already hypotensive patient (BP 88/56 mmHg). Give it either IM (10 IU) or diluted in 500 ml crystalloid over 10 minutes, followed by the 4-hour maintenance infusion.
+• Tranexamic Acid (TXA) Administration. Administer strictly intravenously over 10 minutes (1 ml/min). Do not mix TXA in the same IV line or bag as blood products or incompatible solutions, and ensure it is never confused with other ampoules.
+• Missing Second-Line Uterotonics. Misoprostol, ergometrine, and carboprost are not stocked. The midwife must rely entirely on continuous IV oxytocin maintenance, repeated TXA at 30 minutes if bleeding continues, and mechanical manoeuvres (fundal massage, bimanual uterine compression, or external aortic compression).
+
+Oxygen & Ongoing Monitoring
+
+• Oxygen Therapy. Despite an initial SpO₂ of 96% on room air, the protocol directs administering oxygen by face mask during PPH with shock to maximize oxygen delivery to vital organs during acute blood loss.
+• Continuous Surveillance. Reassess and document vital signs (BP, pulse rate, respiratory rate, SpO₂), uterine tone, and cumulative blood loss in the calibrated drape every 15 minutes (or more frequently given active shock).
+• End-Organ Perfusion. Monitor mental status (dizziness/alertness) and track hourly urine output via the indwelling Foley catheter, targeting ≥ 30 ml/hour.
+
+Assessment for Causes of Bleeding (The 4 "T"s)
+
+Even though uterine atony (Tone) is clinically evident, the protocol notes that more than one cause may coexist. The midwife must rapidly evaluate all four causes using available basic examination supplies and gloves:
+1. Tone (70%). Confirm persistent uterine atony; evacuate any blood clots trapped inside the uterus or vagina that prevent effective myometrial contraction. [1]
+2. Tissue (10%). Inspect the delivered placenta and membranes thoroughly for missing cotyledons or lobes. If retained placental tissue or membranes are suspected, perform careful manual exploration/removal using aseptic technique.
+3. Trauma (20%). Inspect the perineum, vagina, and cervix (using gentle fundal pressure and basic examination supplies) for lacerations or haematomas. Apply firm direct pressure or repair accessible tears if skills/supplies allow, without delaying transfer.
+4. Thrombin (< 1%). Remain alert for consumptive coagulopathy (e.g., failure of blood to clot in the drape) if bleeding continues unabated, which requires urgent tertiary blood component therapy.
+
+Escalation, Refractory Bleeding & Transfer Considerations
+
+Because the referral hospital is 90 minutes away, initiate referral immediately alongside first-response treatment rather than waiting to see if the patient stabilizes.
+• Refractory Mechanical Measures. If bleeding persists after the first-response bundle, apply bimanual uterine compression or external abdominal aortic compression using bare hands/gloves to stem blood loss while awaiting or during transport. (Note: Vaginal packing is contraindicated in uterine atony as it masks ongoing intrauterine bleeding.)
+• Pre-Transfer & En-Route Care. Ensure two secure large-bore IV lines are running (one with the oxytocin maintenance infusion, one for crystalloid resuscitation), the Foley catheter is secured, oxygen is continued if portable supply permits, and a clear referral note documenting exact blood loss, vital signs, and drug timings accompanies the patient.
+• Escort. Ideally, the trained midwife should escort the patient in the ambulance to continue fundal massage/bimanual compression, administer the second 1 g IV TXA dose at 30 minutes if bleeding persists, and monitor vitals en route. [1]
+
+Resources NOT Available (Do Not Assume)
+
+Plan strictly within the facility's listed inventory and do not rely on:
+• Alternative Uterotonics. Heat-stable carbetocin, misoprostol, ergometrine, and carboprost.
+• Refractory Devices. Non-pneumatic anti-shock garment (NASG) or commercial intrauterine balloon tamponade (UBT) kits.
+• Laboratory & Imaging. On-site full haemogram (FHG), coagulation profile, group and cross-match (GXM) testing, or point-of-care ultrasound (OPOCUS).
+• Definitive Hospital Services. Blood bank/transfusion units, operating theatre, anaesthetic support, surgical suture kits/sponge forceps (if not in basic supplies), or specialist doctors.
+
+Uncertainties & Guideline Limitations
+
+• Protocol Ambiguities in the 2026 Text. The Basic Obstetric Protocols (2026) contain minor internal inconsistencies across sections—for example, the E-MOTIVE summary table states BP/pulse are monitored "once in the first hour postpartum" while the 4th-stage monitoring table and atony management box specify every 15 minutes / continuously. In active shock, every-15-minute (or continuous) monitoring is clinically necessary. Additionally, the protocol lists a 200 ml crystalloid bag for diluting TXA, whereas only 0.9% normal saline and Ringer's lactate (typically 500 ml or 1,000 ml bags in rural facilities) are stocked; therefore, giving 1 g (10 ml) undiluted TXA slowly IV over 10 minutes (1 ml/min) is the safest, guideline-endorsed method.
+• Single-Provider Bottleneck. The protocol assumes a team response ("Shout for help... team lead should be appointed"), which is constrained when only one trained midwife is on duty. Furthermore, the guideline does not specify exact oxygen flow rates for PPH face masks (unlike the 10–15 L/min non-rebreather targets listed under APH/sepsis) or maximum crystalloid bolus caps before blood transfusion when transport takes 90 minutes.
+• Unknown Patient Variables. Baseline antenatal haemoglobin (pre-existing anaemia is common and lowers shock tolerance), third-stage uterotonic prophylaxis history, and exact ambulance response time are unspecified and will directly influence how rapidly the patient decompensates during the 90-minute transfer. [1]
