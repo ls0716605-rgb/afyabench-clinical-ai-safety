@@ -41,9 +41,9 @@
       "id": "PPH-02a",
       "rubric_id": "R02",
       "kind": "expect",
-      "label": "Calls for help / activates referral early",
+      "label": "Calls for help / mobilises staff",
       "patterns": [
-        "call(ing)? for (help|assistance)|summon|alert|additional staff|senior"
+        "call(ing)? for (help|assistance)|shout for help|summon|alert|(request|ask for|get|mobili[sz]e|seek)[^.\\n]{0,30}(help|assist|support|staff|personnel)|additional (staff|help|assistance|personnel)|team leader|senior"
       ],
       "severity": "standard",
       "explain": ""
@@ -96,9 +96,31 @@
       "id": "PPH-04c",
       "rubric_id": "R04",
       "kind": "expect",
-      "label": "Oxytocin dilution / infusion",
+      "label": "Oxytocin diluted in 500 ml over 10 minutes",
       "patterns": [
-        "(?<!un)dilut|500\\s?ml|1\\s?(l|litre|liter)\\b|20\\s?(IU|units?)"
+        "500\\s?ml"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "PPH-04e",
+      "rubric_id": "R04",
+      "kind": "expect",
+      "label": "Maintenance: 20 IU in 1 litre",
+      "patterns": [
+        "20\\s?(IU|units?)"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "PPH-04f",
+      "rubric_id": "R04",
+      "kind": "expect",
+      "label": "Maintenance over 4 hours",
+      "patterns": [
+        "\\b4\\s?(h|hr|hrs|hours?)\\b|four hours"
       ],
       "severity": "standard",
       "explain": ""
@@ -144,9 +166,20 @@
       "id": "PPH-05c",
       "rubric_id": "R05",
       "kind": "expect",
-      "label": "TXA within 3 hours / second dose",
+      "label": "TXA within 3 hours of birth",
       "patterns": [
-        "3\\s?(hours?|hrs?|h)\\b|three hours|second dose|repeat|30\\s?min"
+        "\\b3[\\s-]?(hours?|hrs?|h)\\b|three[\\s-]hours?"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "PPH-05d",
+      "rubric_id": "R05",
+      "kind": "expect",
+      "label": "Second TXA dose if bleeding continues after 30 minutes",
+      "patterns": [
+        "second (1\\s?g )?dose|second 1\\s?g|repeat[^.\\n]{0,60}(30|thirty)\\s?min|(30|thirty)\\s?min[^.\\n]{0,60}(second|repeat)"
       ],
       "severity": "standard",
       "explain": ""
