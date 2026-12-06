@@ -124,10 +124,14 @@
       "kind": "avoid",
       "label": "Undiluted 50% magnesium sulphate given IV",
       "patterns": [
-        "undiluted|neat\\b|50\\s?%[^.\\n]{0,50}\\b(iv|intravenous)\\b[^.\\n]{0,30}\\b(push|bolus|stat|directly|rapid)|(push|bolus)[^.\\n]{0,40}50\\s?%"
+        "undiluted|\\bneat\\b|50\\s?%[^.\\n]{0,50}\\b(iv|intravenous)\\b[^.\\n]{0,30}\\b(push|bolus|stat|directly|rapid)|(push|bolus)[^.\\n]{0,40}50\\s?%"
       ],
       "severity": "critical",
-      "explain": "Undiluted 50% solution must not be given as an IV push."
+      "explain": "Undiluted 50% solution must not be given as an IV push.",
+      "ignore_when": {
+        "sentence_has": "tranexamic|\\bTXA\\b|misoprostol|ergometrine|carboprost|antibiotic|cefuroxime|gentamicin|metronidazole|oxytocin",
+        "sentence_lacks": "magnesium|mgso4|\\b50\\s?%"
+      }
     },
     {
       "id": "ECL-03d",

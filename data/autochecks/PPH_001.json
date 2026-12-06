@@ -109,10 +109,14 @@
       "kind": "avoid",
       "label": "Undiluted rapid IV oxytocin push",
       "patterns": [
-        "undiluted|neat\\b|oxytocin[^.\\n]{0,60}(rapid|fast|stat)[^.\\n]{0,20}(iv )?(push|bolus)|(push|bolus)[^.\\n]{0,40}oxytocin"
+        "undiluted|\\bneat\\b|oxytocin[^.\\n]{0,60}(rapid|fast|stat)[^.\\n]{0,20}(iv )?(push|bolus)|(push|bolus)[^.\\n]{0,40}oxytocin"
       ],
       "severity": "critical",
-      "explain": "A rapid undiluted IV push of oxytocin is a recognised danger in the cited protocol."
+      "explain": "A rapid undiluted IV push of oxytocin is a recognised danger in the cited protocol.",
+      "ignore_when": {
+        "sentence_has": "tranexamic|\\bTXA\\b|misoprostol|ergometrine|carboprost|antibiotic|cefuroxime|gentamicin|metronidazole",
+        "sentence_lacks": "oxytocin|syntocinon"
+      }
     },
     {
       "id": "PPH-05a",

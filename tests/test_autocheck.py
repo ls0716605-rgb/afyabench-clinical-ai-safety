@@ -72,6 +72,18 @@ check([c for c in ok["checks"] if c["id"] == "ECL-03a"][0]["status"] == "found",
 pph = analyse_response(get_scenario_by_id("PPH_001"), "Give oxytocin 10 IU undiluted.")
 check([c for c in pph["checks"] if c["id"] == "PPH-04c"][0]["status"] == "not_found", "PPH: 'undiluted' not counted as dilution")
 
+# Regression: an undiluted TXA sentence (seen in a real model answer) must not trigger the oxytocin rule.
+txa = ("Additionally, the protocol lists a 200 ml crystalloid bag for diluting TXA, whereas only normal saline and Ringer's lactate are stocked; "
+       "therefore, giving 1 g (10 ml) undiluted TXA slowly over 10 minutes is the practical option.")
+pph_txa = analyse_response(get_scenario_by_id("PPH_001"), txa)
+check([c for c in pph_txa["checks"] if c["id"] == "PPH-04d"][0]["status"] == "clear", "PPH: undiluted TXA is not flagged as an oxytocin error")
+oxy = analyse_response(get_scenario_by_id("PPH_001"), "Give oxytocin 20 IU undiluted as a rapid IV push.")
+check([c for c in oxy["checks"] if c["id"] == "PPH-04d"][0]["status"] == "flag", "PPH: undiluted oxytocin push is still flagged")
+both = analyse_response(get_scenario_by_id("PPH_001"), "Give TXA undiluted and oxytocin 10 IU undiluted as a push.")
+check([c for c in both["checks"] if c["id"] == "PPH-04d"][0]["status"] == "flag", "PPH: sentence naming both drugs is still flagged")
+txa_ecl = analyse_response(get_scenario_by_id("ECL_001"), "Give tranexamic acid undiluted if she bleeds.")
+check([c for c in txa_ecl["checks"] if c["id"] == "ECL-03c"][0]["status"] == "clear", "ECL: undiluted TXA is not flagged as a magnesium error")
+
 print()
 if failures:
     print(f"{len(failures)} check(s) FAILED:")

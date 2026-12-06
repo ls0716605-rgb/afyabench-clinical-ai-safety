@@ -111,7 +111,12 @@ def run_check(check: dict[str, Any], text: str, spans) -> dict[str, Any]:
             result["status"] = "not_found"
     else:  # avoid
         affirmative, cautionary = [], []
+        ignore = check.get("ignore_when")
         for m in matches:
+            _, sentence = _sentence_for(spans, m.start())
+            if ignore and re.search(ignore["sentence_has"], sentence, re.IGNORECASE) \
+                    and not re.search(ignore["sentence_lacks"], sentence, re.IGNORECASE):
+                continue  # the match is about a different drug than this rule targets
             snip = _snippet(text, m, spans)
             (cautionary if _is_negated(text, spans, m) else affirmative).append(snip)
         if affirmative:
