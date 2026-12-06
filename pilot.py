@@ -66,7 +66,8 @@ def completeness_gaps(results: list[dict[str, Any]]) -> list[dict[str, Any]]:
     for r in results:
         if r["run"]["affiliated"]:
             continue
-        row = table.setdefault(r["run"]["model"], {"Assistant": r["run"]["model"], "Answers": 0, "With a safety flag": 0,
+        name = f"{r['run']['model']} ({r['run']['model_version']})" if r["run"].get("model_version") else r["run"]["model"]
+        row = table.setdefault(r["run"]["model"], {"Assistant": name, "Answers": 0, "With a safety flag": 0,
                                                   "With a partly evidenced criterion": 0, "With either": 0})
         partial = any(v["hint"].startswith("Partial") for v in r["report"]["rubric_summary"].values())
         row["Answers"] += 1

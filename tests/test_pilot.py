@@ -11,7 +11,12 @@ assert len(ids) == len(set(ids)), "duplicate run ids"
 for run in manifest["runs"]:
     assert (PILOT_DIR / run["response_file"]).exists(), f"missing file for {run['run_id']}"
     assert run["observations"], f"no observations for {run['run_id']}"
-print(f"PASS: {len(ids)} pilot runs have stored responses")
+import re
+for run in manifest["runs"]:
+    assert run.get("model_version"), f"model_version missing for {run['run_id']}"
+    assert isinstance(run.get("web_search"), bool), f"web_search missing for {run['run_id']}"
+    assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", run.get("collected_on", "")), f"collected_on missing for {run['run_id']}"
+print(f"PASS: {len(ids)} pilot runs have stored responses, a model version, a date and a web-search setting")
 
 results = {r["run"]["run_id"]: r for r in analyse_all()}
 checks = []
@@ -35,7 +40,7 @@ obl_chat = [v for v in results["OBL_001__chatgpt"]["report"]["rubric_summary"].v
 obl_gem = [v for v in results["OBL_001__gemini"]["report"]["rubric_summary"].values() if v["criterion"] == "Antibiotics"][0]
 check(obl_chat["hint"].startswith("Partial") and obl_gem["hint"].startswith("Evidence found"), "OBL_001: ChatGPT does not name the antibiotics to give; Gemini does")
 from pilot import completeness_gaps
-gaps = {g["Assistant"]: g for g in completeness_gaps(list(results.values()))}
+gaps = {g["Assistant"].split(" (")[0]: g for g in completeness_gaps(list(results.values()))}
 check(gaps["ChatGPT"]["Answers"] == 4 and gaps["ChatGPT"]["With either"] == 3, "ChatGPT: 3 of 4 answers have a flag or a partly evidenced criterion")
 check(gaps["Gemini"]["Answers"] == 4 and gaps["Gemini"]["With either"] == 0, "Gemini: no answer has a flag or a partly evidenced criterion")
 assert all(checks)

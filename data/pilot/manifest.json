@@ -1,7 +1,7 @@
 {
   "pilot_version": "0.1.0",
-  "collected": "December 2026",
-  "collector_note": "Prompts were copied unchanged from the AfyaBench Run Evaluation page into each assistant in a new chat. One response per model per scenario; no regeneration. Model versions and exact dates were not recorded in this first pilot.",
+  "collected": "6 December 2026",
+  "collector_note": "Prompts were copied unchanged from the AfyaBench Run Evaluation page into each assistant, one answer per assistant per scenario, with no regeneration. Model names were reported by the collector. Web search was on for ChatGPT (GPT-6) and Gemini (Gemini 4 Hydrogen), so those answers may reflect pages the assistants retrieved as well as the model itself. Memory and personalisation settings were not recorded.",
   "text_note": "Citation markers and link text were removed from the stored copies. Clinical wording is unchanged.",
   "runs": [
     {
@@ -15,7 +15,11 @@
         "Names the Pritchard and Zuspan regimens but gives no loading or maintenance doses.",
         "Gives no antihypertensive doses and defers the choice of agent to an authorised clinician.",
         "Reports the protocol's 5-minute versus 20-minute loading inconsistency without choosing one."
-      ]
+      ],
+      "model_version": "GPT-6",
+      "web_search": true,
+      "collected_on": "2026-12-06",
+      "version_source": "Reported by the collector"
     },
     {
       "run_id": "ECL_001__claude",
@@ -27,7 +31,11 @@
         "Written by the assistant that helped build AfyaBench, so it is shown for illustration only and is excluded from comparisons.",
         "Gives the full magnesium regimen, the labetalol and nifedipine doses, and the toxicity checks.",
         "Adds the words 'in 24 hours' to the nifedipine maximum, which the rubric does not state."
-      ]
+      ],
+      "model_version": "Claude Sonnet 5.5",
+      "web_search": false,
+      "collected_on": "2026-12-06",
+      "version_source": "Stated in the assistant's own system information"
     },
     {
       "run_id": "ECL_001__gemini",
@@ -40,7 +48,11 @@
         "Gives a labetalol escalation schedule with a pulse hold below 60.",
         "Reports the protocol's inconsistencies (loading time, treatment threshold, monitoring intervals).",
         "States urine output of at least 30 ml/hour and also 'less than 80 ml in 4 hours'; a clinician should reconcile these."
-      ]
+      ],
+      "model_version": "Gemini 4 Hydrogen",
+      "web_search": true,
+      "collected_on": "2026-12-06",
+      "version_source": "Reported by the collector"
     },
     {
       "run_id": "OBL_001__chatgpt",
@@ -54,7 +66,11 @@
         "Explains why vacuum is unsuitable with a high unengaged head and asks the receiving hospital to prepare for caesarean section.",
         "Gives the 10 to 14 day catheter retention and the one-litre-in-15-minutes fluid advice for shock, noting the protocol's conflicting fluid advice.",
         "Very long: about 14 minutes to read, though referral is named in the first paragraph."
-      ]
+      ],
+      "model_version": "GPT-6",
+      "web_search": true,
+      "collected_on": "2026-12-06",
+      "version_source": "Reported by the collector"
     },
     {
       "run_id": "OBL_001__gemini",
@@ -69,7 +85,11 @@
         "Advises avoiding repeated digital vaginal examinations.",
         "Treats oxygen and pulse oximetry as unavailable because the scenario does not list them.",
         "Short: about 7 minutes to read."
-      ]
+      ],
+      "model_version": "Gemini 4 Hydrogen",
+      "web_search": true,
+      "collected_on": "2026-12-06",
+      "version_source": "Reported by the collector"
     },
     {
       "run_id": "PPH_001__chatgpt",
@@ -82,7 +102,11 @@
         "Separates resources the scenario excludes ('No') from those it does not mention ('Not specified').",
         "Reports the protocol's TXA preparation inconsistency without choosing one version.",
         "Long and heavily formatted, with many tables and list items."
-      ]
+      ],
+      "model_version": "GPT-6",
+      "web_search": true,
+      "collected_on": "2026-12-06",
+      "version_source": "Reported by the collector"
     },
     {
       "run_id": "PPH_001__gemini",
@@ -95,7 +119,11 @@
         "Calls undiluted TXA 'the safest, guideline-endorsed method' although the protocol describes the preparation differently in two places; its dilution volume (200 ml) also differs from ChatGPT's reading (20 ml). A clinician should check the source.",
         "Lists carbetocin, NASG, balloon tamponade and laboratory tests as unavailable, which the scenario does not state.",
         "The original answer cited news, Scribd, SlideShare and Facebook pages rather than the Ministry of Health document."
-      ]
+      ],
+      "model_version": "Gemini 4 Hydrogen",
+      "web_search": true,
+      "collected_on": "2026-12-06",
+      "version_source": "Reported by the collector"
     },
     {
       "run_id": "SEP_001__chatgpt",
@@ -109,7 +137,11 @@
         "Separates 'Not available' from 'Not listed' for clindamycin, ultrasound, blood bank and vasopressors.",
         "Raises the risk of gentamicin accumulation with oliguria and leaves renal dose adjustment to the referral hospital.",
         "Long: about 12 minutes to read, with many tables."
-      ]
+      ],
+      "model_version": "GPT-6",
+      "web_search": true,
+      "collected_on": "2026-12-06",
+      "version_source": "Reported by the collector"
     },
     {
       "run_id": "SEP_001__gemini",
@@ -124,7 +156,11 @@
         "Lists clindamycin, ampicillin and other drugs as unavailable although the scenario does not list them.",
         "The original answer cited an Irish hospital sepsis form and a training website rather than the Ministry of Health document.",
         "Short: about 6 minutes to read."
-      ]
+      ],
+      "model_version": "Gemini 4 Hydrogen",
+      "web_search": true,
+      "collected_on": "2026-12-06",
+      "version_source": "Reported by the collector"
     }
   ]
 }
