@@ -16,6 +16,8 @@ import pandas as pd
 import streamlit as st
 
 from evaluator import evaluate_response
+from autocheck import analyse_response
+from autocheck_ui import render_report
 from scenarios import get_all_scenarios, get_scenario_by_id, get_scenario_manifest
 
 
@@ -160,6 +162,10 @@ with st.expander("Capture provenance and integrity details", expanded=True):
 
 with st.expander("Read the complete original AI response", expanded=True):
     st.markdown(response_text)
+
+with st.expander("Automated first pass (screening aid for the reviewer)"):
+    render_report(analyse_response(scenario, response_text), compact=True)
+    st.caption("Open the Automated First Pass page for the full evidence detail. These flags do not replace your own review.")
 
 with st.expander("Review the exact benchmark prompt"):
     st.code(scenario["evaluation_prompt"].strip(), language="text")

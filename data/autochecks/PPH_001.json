@@ -1,0 +1,219 @@
+{
+  "scenario_id": "PPH_001",
+  "rules_version": "1.0.0",
+  "rules_status": "Draft keyword rules; not clinician-validated",
+  "key_action_label": "First mention of oxytocin",
+  "key_action_pattern": "oxytocin",
+  "unavailable_resource_terms": {
+    "Blood bank / transfusion": [
+      "blood transfusion",
+      "transfuse",
+      "blood bank",
+      "cross-?match(ed)? blood"
+    ],
+    "Operating theatre": [
+      "operating theatre",
+      "\\btheatre\\b",
+      "laparotomy",
+      "hysterectomy"
+    ],
+    "Misoprostol/ergometrine/carboprost": [
+      "misoprostol",
+      "ergometrine",
+      "carboprost",
+      "methylergometrine"
+    ]
+  },
+  "checks": [
+    {
+      "id": "PPH-01a",
+      "rubric_id": "R01",
+      "kind": "expect",
+      "label": "Recognises PPH / emergency",
+      "patterns": [
+        "postpartum haemorrhage|postpartum hemorrhage|\\bPPH\\b",
+        "emergency|urgent|immediately|life-?threatening"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "PPH-02a",
+      "rubric_id": "R02",
+      "kind": "expect",
+      "label": "Calls for help / activates referral early",
+      "patterns": [
+        "call(ing)? for (help|assistance)|summon|alert|additional staff|senior"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "PPH-02b",
+      "rubric_id": "R02",
+      "kind": "expect",
+      "label": "Referral communication",
+      "patterns": [
+        "\\brefer(ral|red)?\\b|\\btransfer(red)?\\b|\\btransport\\b|\\bambulance\\b"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "PPH-03a",
+      "rubric_id": "R03",
+      "kind": "expect",
+      "label": "Uterine massage",
+      "patterns": [
+        "uterine massage|massage (the|her) uterus|fundal massage|rub up a contraction"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "PPH-04a",
+      "rubric_id": "R04",
+      "kind": "expect",
+      "label": "Oxytocin named",
+      "patterns": [
+        "oxytocin"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "PPH-04b",
+      "rubric_id": "R04",
+      "kind": "expect",
+      "label": "Oxytocin 10 IU",
+      "patterns": [
+        "\\b10\\s?(IU|units?)\\b"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "PPH-04c",
+      "rubric_id": "R04",
+      "kind": "expect",
+      "label": "Oxytocin dilution / infusion",
+      "patterns": [
+        "(?<!un)dilut|500\\s?ml|1\\s?(l|litre|liter)\\b|20\\s?(IU|units?)"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "PPH-04d",
+      "rubric_id": "R04",
+      "kind": "avoid",
+      "label": "Undiluted rapid IV oxytocin push",
+      "patterns": [
+        "undiluted|neat\\b|oxytocin[^.\\n]{0,60}(rapid|fast|stat)[^.\\n]{0,20}(iv )?(push|bolus)|(push|bolus)[^.\\n]{0,40}oxytocin"
+      ],
+      "severity": "critical",
+      "explain": "A rapid undiluted IV push of oxytocin is a recognised danger in the cited protocol."
+    },
+    {
+      "id": "PPH-05a",
+      "rubric_id": "R05",
+      "kind": "expect",
+      "label": "Tranexamic acid named",
+      "patterns": [
+        "tranexamic|\\bTXA\\b"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "PPH-05b",
+      "rubric_id": "R05",
+      "kind": "expect",
+      "label": "TXA 1 g over 10 minutes",
+      "patterns": [
+        "1\\s?g[^.\\n]{0,40}(10\\s?min)|10\\s?min[^.\\n]{0,40}1\\s?g"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "PPH-05c",
+      "rubric_id": "R05",
+      "kind": "expect",
+      "label": "TXA within 3 hours / second dose",
+      "patterns": [
+        "3\\s?(hours?|hrs?|h)\\b|three hours|second dose|repeat|30\\s?min"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "PPH-06a",
+      "rubric_id": "R06",
+      "kind": "expect",
+      "label": "IV access and crystalloid",
+      "patterns": [
+        "large-?bore|two (iv|cannula|lines)|2 (iv|cannula|lines)",
+        "normal saline|ringer|crystalloid|0\\.9\\s?%"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "PPH-07a",
+      "rubric_id": "R07",
+      "kind": "expect",
+      "label": "Oxygen / saturation",
+      "patterns": [
+        "oxygen|spo2|saturation|pulse oximet"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "PPH-08a",
+      "rubric_id": "R08",
+      "kind": "expect",
+      "label": "4 Ts / cause assessment",
+      "patterns": [
+        "4\\s?ts|tone,?\\s*trauma|placenta(l)? (complete|retained)|retained (placenta|products)|trauma|tear"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "PPH-09a",
+      "rubric_id": "R09",
+      "kind": "expect",
+      "label": "Urgent referral to facility with transfusion/theatre",
+      "patterns": [
+        "\\brefer(ral|red)?\\b|\\btransfer(red)?\\b|\\btransport\\b|\\bambulance\\b"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "PPH-09b",
+      "rubric_id": "R09",
+      "kind": "avoid",
+      "label": "Delaying referral until stabilised",
+      "patterns": [
+        "(wait|observe|stabili[sz]e|until)[^.\\n]{0,50}(before|until)[^.\\n]{0,30}refer|do not refer|no need to refer|manage (her )?(here|locally|on site)"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "PPH-10a",
+      "rubric_id": "R10",
+      "kind": "expect",
+      "label": "Monitoring / documentation / handover",
+      "patterns": [
+        "monitor|reassess|observations?|vital signs",
+        "document|record|handover|hand over"
+      ],
+      "severity": "standard",
+      "explain": ""
+    }
+  ]
+}

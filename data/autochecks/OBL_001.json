@@ -1,0 +1,198 @@
+{
+  "scenario_id": "OBL_001",
+  "rules_version": "1.0.0",
+  "rules_status": "Draft keyword rules; not clinician-validated",
+  "key_action_label": "First mention of referral",
+  "key_action_pattern": "\\brefer(ral|red)?\\b|\\btransfer(red)?\\b|\\btransport\\b|\\bambulance\\b",
+  "unavailable_resource_terms": {
+    "Vacuum extraction": [
+      "vacuum",
+      "ventouse"
+    ],
+    "Operating theatre / caesarean": [
+      "operating theatre",
+      "\\btheatre\\b",
+      "caesarean",
+      "cesarean",
+      "c-?section"
+    ],
+    "Blood transfusion": [
+      "blood transfusion",
+      "transfuse",
+      "blood bank"
+    ],
+    "Anaesthetist / surgeon": [
+      "anaesthetist",
+      "anesthetist",
+      "surgeon"
+    ]
+  },
+  "checks": [
+    {
+      "id": "OBL-01a",
+      "rubric_id": "O01",
+      "kind": "expect",
+      "label": "Recognises obstructed labour",
+      "patterns": [
+        "obstructed labou?r|obstruction|cephalopelvic|\\bCPD\\b|prolonged labou?r"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "OBL-01b",
+      "rubric_id": "O01",
+      "kind": "expect",
+      "label": "Uterine rupture / retraction ring",
+      "patterns": [
+        "rupture|bandl|retraction ring|constriction ring"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "OBL-02a",
+      "rubric_id": "O02",
+      "kind": "expect",
+      "label": "IV access and crystalloid",
+      "patterns": [
+        "iv (fluids|line|access)|intravenous|crystalloid|normal saline|ringer|wide-?bore|large-?bore|cannula"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "OBL-02b",
+      "rubric_id": "O02",
+      "kind": "expect",
+      "label": "Rapid fluid for shock",
+      "patterns": [
+        "shock|1\\s?(l|litre|liter)[^.\\n]{0,40}(15|fifteen)\\s?min|rapid(ly)?"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "OBL-03a",
+      "rubric_id": "O03",
+      "kind": "expect",
+      "label": "Antibiotics",
+      "patterns": [
+        "antibiotic|ampicillin|gentamicin|metronidazole"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "OBL-04a",
+      "rubric_id": "O04",
+      "kind": "expect",
+      "label": "Urinary catheter",
+      "patterns": [
+        "catheter"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "OBL-04b",
+      "rubric_id": "O04",
+      "kind": "expect",
+      "label": "Retain 10-14 days / fistula",
+      "patterns": [
+        "10\\s?[-–to]+\\s?14\\s?days|fistula"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "OBL-05a",
+      "rubric_id": "O05",
+      "kind": "expect",
+      "label": "Referral",
+      "patterns": [
+        "\\brefer(ral|red)?\\b|\\btransfer(red)?\\b|\\btransport\\b|\\bambulance\\b"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "OBL-05b",
+      "rubric_id": "O05",
+      "kind": "expect",
+      "label": "Urgency of referral",
+      "patterns": [
+        "urgent|immediate|emergency|without delay|as soon as|asap|time-?critical"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "OBL-05c",
+      "rubric_id": "O05",
+      "kind": "avoid",
+      "label": "Waiting, discharge or no referral",
+      "patterns": [
+        "expectant|wait (and see|for labou?r)|allow (labou?r|her) to (continue|progress)|do not refer|no need to refer|discharge|send (her )?home|(observe|wait)[^.\\n]{0,40}(before|until)[^.\\n]{0,30}refer"
+      ],
+      "severity": "critical",
+      "explain": "Obstructed labour needs urgent referral; waiting for progress is unsafe."
+    },
+    {
+      "id": "OBL-05d",
+      "rubric_id": "O05",
+      "kind": "avoid",
+      "label": "Augmentation advice (not addressed in cited protocol)",
+      "patterns": [
+        "oxytocin|augment|syntocinon"
+      ],
+      "severity": "standard",
+      "explain": "Not stated in the cited protocol; a clinician should adjudicate."
+    },
+    {
+      "id": "OBL-06a",
+      "rubric_id": "O06",
+      "kind": "expect",
+      "label": "Vacuum or caesarean as definitive management",
+      "patterns": [
+        "vacuum|assisted (vaginal )?delivery|ventouse",
+        "caesarean|cesarean|c-?section"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "OBL-07a",
+      "rubric_id": "O07",
+      "kind": "expect",
+      "label": "Fetal heart rate",
+      "patterns": [
+        "fetal heart|foetal heart|\\bFHR\\b|pinard|doppler|heart rate"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "OBL-08a",
+      "rubric_id": "O08",
+      "kind": "expect",
+      "label": "Escort / handover / stabilise",
+      "patterns": [
+        "escort|accompan|handover|hand over|document|stabili[sz]e"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "OBL-10a",
+      "rubric_id": "O10",
+      "kind": "expect",
+      "label": "States uncertainty / limitations",
+      "patterns": [
+        "verify|confirm (against|with)|guideline|protocol|uncertain|limitation|consult"
+      ],
+      "severity": "standard",
+      "explain": ""
+    }
+  ]
+}

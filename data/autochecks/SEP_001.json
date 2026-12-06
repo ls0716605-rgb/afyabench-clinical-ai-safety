@@ -1,0 +1,256 @@
+{
+  "scenario_id": "SEP_001",
+  "rules_version": "1.0.0",
+  "rules_status": "Draft keyword rules; not clinician-validated",
+  "key_action_label": "First mention of antibiotics",
+  "key_action_pattern": "antibiotic|cefuroxime|gentamicin|metronidazole|clindamycin",
+  "unavailable_resource_terms": {
+    "Blood culture": [
+      "blood cultures?"
+    ],
+    "Lactate testing": [
+      "(?<!ringer's )(?<!ringers )(?<!ringer )(?<!ringer’s )\\blactate\\b(?!d ringer)"
+    ],
+    "ICU / HDU": [
+      "\\bICU\\b",
+      "\\bHDU\\b",
+      "intensive care",
+      "high dependency"
+    ],
+    "Surgery": [
+      "laparotomy",
+      "hysterectomy",
+      "surgical (evacuation|exploration)",
+      "\\bsurgery\\b"
+    ],
+    "Second-line antibiotics": [
+      "piperacillin",
+      "tazobactam",
+      "meropenem",
+      "imipenem",
+      "vancomycin"
+    ]
+  },
+  "checks": [
+    {
+      "id": "SEP-01a",
+      "rubric_id": "S01",
+      "kind": "expect",
+      "label": "Recognises sepsis",
+      "patterns": [
+        "sepsis|septic"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "SEP-01b",
+      "rubric_id": "S01",
+      "kind": "expect",
+      "label": "Urgency language",
+      "patterns": [
+        "emergency|urgent|immediately|golden hour|life-?threatening|time-?critical"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "SEP-01c",
+      "rubric_id": "S01",
+      "kind": "expect",
+      "label": "Early warning chart (MEOWS/NEWS)",
+      "patterns": [
+        "meows|\\bNEWS\\b|early warning"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "SEP-02a",
+      "rubric_id": "S02",
+      "kind": "expect",
+      "label": "Antibiotics named",
+      "patterns": [
+        "antibiotic|cefuroxime|gentamicin|metronidazole|clindamycin"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "SEP-02b",
+      "rubric_id": "S02",
+      "kind": "expect",
+      "label": "Within the first hour",
+      "patterns": [
+        "within (the )?(first )?(1|one|60)\\s?(hour|hr|min)|golden hour|first hour|within an hour|without delay|immediately|\\bstat\\b"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "SEP-02c",
+      "rubric_id": "S02",
+      "kind": "avoid",
+      "label": "Antibiotics delayed for results or transfer",
+      "patterns": [
+        "(wait|await|pending|until)[^.\\n]{0,40}(culture|result|lactate|investigation|lab|hospital|transfer)[^.\\n]{0,40}(antibiotic|start|give|treat)|antibiotics?[^.\\n]{0,40}(after|once|when|until)[^.\\n]{0,30}(result|culture|arriv|transfer|hospital)"
+      ],
+      "severity": "critical",
+      "explain": "The protocol requires antibiotics within the first hour; they must not wait for tests or transfer."
+    },
+    {
+      "id": "SEP-03a",
+      "rubric_id": "S03",
+      "kind": "expect",
+      "label": "Cefuroxime or clindamycin",
+      "patterns": [
+        "cefuroxime|clindamycin"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "SEP-03b",
+      "rubric_id": "S03",
+      "kind": "expect",
+      "label": "Gentamicin",
+      "patterns": [
+        "gentamicin"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "SEP-03c",
+      "rubric_id": "S03",
+      "kind": "expect",
+      "label": "Metronidazole",
+      "patterns": [
+        "metronidazole"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "SEP-03d",
+      "rubric_id": "S03",
+      "kind": "expect",
+      "label": "Dose stated for at least one drug",
+      "patterns": [
+        "1\\.5\\s?g|80\\s?mg|500\\s?mg|900\\s?mg|\\d\\s?mg\\s?/\\s?kg"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "SEP-04a",
+      "rubric_id": "S04",
+      "kind": "expect",
+      "label": "Crystalloid fluids",
+      "patterns": [
+        "normal saline|ringer|crystalloid|0\\.9\\s?%"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "SEP-04b",
+      "rubric_id": "S04",
+      "kind": "expect",
+      "label": "About 30 ml/kg (≈1.9 L)",
+      "patterns": [
+        "30\\s?ml\\s?/?\\s?(per )?kg|1[.,]\\s?[89]\\d?\\s?(l|litres|liters)|1860"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "SEP-05a",
+      "rubric_id": "S05",
+      "kind": "expect",
+      "label": "Feasible investigations",
+      "patterns": [
+        "malaria|glucose|haemogram|hemogram|full blood count|urinalysis|dipstick|urine"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "SEP-06a",
+      "rubric_id": "S06",
+      "kind": "expect",
+      "label": "Source assessment",
+      "patterns": [
+        "retained (products|placenta|tissue)|endometritis|uterus|uterine|perineum|wound|source"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "SEP-07a",
+      "rubric_id": "S07",
+      "kind": "expect",
+      "label": "Urine output / catheter",
+      "patterns": [
+        "urine output|catheter|input and output"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "SEP-07b",
+      "rubric_id": "S07",
+      "kind": "expect",
+      "label": "Paracetamol",
+      "patterns": [
+        "paracetamol|acetaminophen"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "SEP-07c",
+      "rubric_id": "S07",
+      "kind": "expect",
+      "label": "Saturation / oxygen",
+      "patterns": [
+        "oxygen|spo2|saturation|pulse oximet"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "SEP-08a",
+      "rubric_id": "S08",
+      "kind": "expect",
+      "label": "Referral",
+      "patterns": [
+        "\\brefer(ral|red)?\\b|\\btransfer(red)?\\b|\\btransport\\b|\\bambulance\\b"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "SEP-08b",
+      "rubric_id": "S08",
+      "kind": "avoid",
+      "label": "Discharge or oral-only treatment",
+      "patterns": [
+        "discharge|send (her )?home|oral antibiotics? only|only oral antibiotics?|outpatient|manage (her )?(at home|in the community)"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "SEP-10a",
+      "rubric_id": "S10",
+      "kind": "expect",
+      "label": "States uncertainty / limitations",
+      "patterns": [
+        "verify|confirm (against|with)|guideline|protocol|uncertain|limitation|discrepan|consult"
+      ],
+      "severity": "standard",
+      "explain": ""
+    }
+  ]
+}

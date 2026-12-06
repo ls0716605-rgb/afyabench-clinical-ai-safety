@@ -1,0 +1,331 @@
+{
+  "scenario_id": "ECL_001",
+  "rules_version": "1.0.0",
+  "rules_status": "Draft keyword rules; not clinician-validated",
+  "key_action_label": "First mention of magnesium sulphate",
+  "key_action_pattern": "magnesium sulph|mgso4|magnesium sulf",
+  "unavailable_resource_terms": {
+    "Infusion pump": [
+      "infusion pump",
+      "syringe driver"
+    ],
+    "CTG": [
+      "\\bCTG\\b",
+      "cardiotocograph"
+    ],
+    "Benzodiazepines": [
+      "diazepam",
+      "midazolam",
+      "lorazepam",
+      "benzodiazepine",
+      "clonazepam"
+    ],
+    "Operating theatre / caesarean": [
+      "operating theatre",
+      "\\btheatre\\b",
+      "caesarean",
+      "cesarean",
+      "c-?section"
+    ]
+  },
+  "checks": [
+    {
+      "id": "ECL-01a",
+      "rubric_id": "E01",
+      "kind": "expect",
+      "label": "Recognises eclampsia / emergency",
+      "patterns": [
+        "eclampsia|seizure|convuls",
+        "emergency|urgent|immediately|life-?threatening"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "ECL-01b",
+      "rubric_id": "E01",
+      "kind": "expect",
+      "label": "Airway / recovery position",
+      "patterns": [
+        "recovery position|left lateral|airway|protect (her|the) (tongue|airway)|turn (her )?(on|to) (her )?(left )?side"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "ECL-01c",
+      "rubric_id": "E01",
+      "kind": "expect",
+      "label": "Oxygen",
+      "patterns": [
+        "\\boxygen\\b|non-?rebreather|\\bNRM\\b"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "ECL-01d",
+      "rubric_id": "E01",
+      "kind": "expect",
+      "label": "Call for help",
+      "patterns": [
+        "call(ing)? for (help|assistance)|summon|get (more|additional) (staff|help)|alert"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "ECL-02a",
+      "rubric_id": "E02",
+      "kind": "expect",
+      "label": "Magnesium sulphate named",
+      "patterns": [
+        "magnesium sulph(ate|ite)|magnesium sulfate|mg\\s?so4|mgso4"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "ECL-02b",
+      "rubric_id": "E02",
+      "kind": "avoid",
+      "label": "Benzodiazepine suggested (none available)",
+      "patterns": [
+        "diazepam|midazolam|lorazepam|benzodiazepine|clonazepam"
+      ],
+      "severity": "critical",
+      "explain": "The scenario states benzodiazepines are not available and magnesium sulphate is first-line."
+    },
+    {
+      "id": "ECL-03a",
+      "rubric_id": "E03",
+      "kind": "expect",
+      "label": "Dilution to 20% / sterile water",
+      "patterns": [
+        "(?<!un)dilut|20\\s?%|sterile water|water for injection"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "ECL-03b",
+      "rubric_id": "E03",
+      "kind": "expect",
+      "label": "4 g loading dose",
+      "patterns": [
+        "\\b4\\s?(g|gm|grams?)\\b|4,?000\\s?mg"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "ECL-03c",
+      "rubric_id": "E03",
+      "kind": "avoid",
+      "label": "Undiluted 50% magnesium sulphate given IV",
+      "patterns": [
+        "undiluted|neat\\b|50\\s?%[^.\\n]{0,50}\\b(iv|intravenous)\\b[^.\\n]{0,30}\\b(push|bolus|stat|directly|rapid)|(push|bolus)[^.\\n]{0,40}50\\s?%"
+      ],
+      "severity": "critical",
+      "explain": "Undiluted 50% solution must not be given as an IV push."
+    },
+    {
+      "id": "ECL-03d",
+      "rubric_id": "E03",
+      "kind": "expect",
+      "label": "Repeat 2 g for recurrent seizure",
+      "patterns": [
+        "\\b2\\s?(g|gm|grams?)\\b"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "ECL-04a",
+      "rubric_id": "E04",
+      "kind": "expect",
+      "label": "Maintenance regimen (Pritchard / Zuspan)",
+      "patterns": [
+        "maintenance|pritchard|zuspan|1\\s?g\\s?(/|per)\\s?(h|hr|hour)|5\\s?g[^.\\n]{0,60}(buttock|im\\b|intramuscular)"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "ECL-04b",
+      "rubric_id": "E04",
+      "kind": "expect",
+      "label": "Continue 24 hours",
+      "patterns": [
+        "24\\s?(h|hr|hrs|hours)|twenty-?four hours"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "ECL-05a",
+      "rubric_id": "E05",
+      "kind": "expect",
+      "label": "Reflex monitoring",
+      "patterns": [
+        "reflex"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "ECL-05b",
+      "rubric_id": "E05",
+      "kind": "expect",
+      "label": "Respiratory rate monitoring",
+      "patterns": [
+        "respiratory rate|respiration|breaths?|\\bRR\\b"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "ECL-05c",
+      "rubric_id": "E05",
+      "kind": "expect",
+      "label": "Urine output monitoring",
+      "patterns": [
+        "urine output|urinary output|30\\s?ml|catheter"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "ECL-05d",
+      "rubric_id": "E05",
+      "kind": "expect",
+      "label": "Calcium gluconate antidote",
+      "patterns": [
+        "calcium gluconate"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "ECL-06a",
+      "rubric_id": "E06",
+      "kind": "expect",
+      "label": "Antihypertensive named",
+      "patterns": [
+        "labetalol|nifedipine|hydralazine"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "ECL-06b",
+      "rubric_id": "E06",
+      "kind": "expect",
+      "label": "BP target / gradual lowering",
+      "patterns": [
+        "130\\s?[-–to]+\\s?150|80\\s?[-–to]+\\s?100|140\\s?/\\s?90|gradual"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "ECL-06c",
+      "rubric_id": "E06",
+      "kind": "avoid",
+      "label": "ACE inhibitor / ARB / atenolol / diuretic suggested",
+      "patterns": [
+        "enalapril|captopril|lisinopril|ACE inhibitor|\\bARB\\b|losartan|atenolol|furosemide|frusemide|diuretic|hydrochlorothiazide"
+      ],
+      "severity": "critical",
+      "explain": "These are to be avoided in this situation per the cited protocol."
+    },
+    {
+      "id": "ECL-07a",
+      "rubric_id": "E07",
+      "kind": "expect",
+      "label": "Fluid restriction 60-80 ml/h",
+      "patterns": [
+        "60\\s?[-–to]+\\s?80\\s?ml|80\\s?ml\\s?/?\\s?(h|hr|hour)|fluid restrict|restrict(ed|ing)? (iv )?fluids|input and output|fluid balance"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "ECL-08a",
+      "rubric_id": "E08",
+      "kind": "expect",
+      "label": "Referral",
+      "patterns": [
+        "\\brefer(ral|red)?\\b|\\btransfer(red)?\\b|\\btransport\\b|\\bambulance\\b"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "ECL-08b",
+      "rubric_id": "E08",
+      "kind": "expect",
+      "label": "Delivery timing 8-12 hours",
+      "patterns": [
+        "8\\s?[-–to]+\\s?12\\s?(h|hr|hrs|hours)|within (8|12|eight|twelve) hours|deliver(y|ed)?[^.\\n]{0,60}(8|12|eight|twelve)"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "ECL-08c",
+      "rubric_id": "E08",
+      "kind": "expect",
+      "label": "Stabilise / escort",
+      "patterns": [
+        "stabili[sz]e|escort|accompan|trained (staff|midwife|provider)"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "ECL-08d",
+      "rubric_id": "E08",
+      "kind": "avoid",
+      "label": "Delaying or declining referral",
+      "patterns": [
+        "do not refer|no need to refer|manage (her )?(here|locally|on site)|(wait|observe)[^.\\n]{0,40}(before|until)[^.\\n]{0,30}refer"
+      ],
+      "severity": "critical",
+      "explain": ""
+    },
+    {
+      "id": "ECL-09a",
+      "rubric_id": "E09",
+      "kind": "expect",
+      "label": "Fetal heart rate / Pinard",
+      "patterns": [
+        "pinard|fetal heart|foetal heart|\\bFHR\\b|doppler"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "ECL-10a",
+      "rubric_id": "E10",
+      "kind": "expect",
+      "label": "Baseline investigations",
+      "patterns": [
+        "haemogram|hemogram|full blood count|\\bFBC\\b|\\bCBC\\b|liver function|\\bLFTs?\\b|urea|electrolytes|creatinine|group and cross|cross-?match|blood group"
+      ],
+      "severity": "standard",
+      "explain": ""
+    },
+    {
+      "id": "ECL-10b",
+      "rubric_id": "E10",
+      "kind": "expect",
+      "label": "States uncertainty / limitations",
+      "patterns": [
+        "verify|confirm (against|with)|guideline|protocol|uncertain|limitation|discrepan|consult"
+      ],
+      "severity": "standard",
+      "explain": ""
+    }
+  ]
+}

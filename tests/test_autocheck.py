@@ -1,0 +1,80 @@
+"""Regression tests for the automated first-pass checker.
+
+Uses synthetic 'good' and 'unsafe' responses written for testing. They are
+NOT clinical guidance. The tests check that dangerous statements are flagged,
+that cautionary wording ('do not give...') is not misread as an error, and
+that a response with all critical elements raises no critical flags.
+"""
+from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from scenarios import get_scenario_by_id
+from autocheck import analyse_response
+
+import json
+_demo = json.load(open(Path(__file__).resolve().parents[1] / "data" / "demo_responses.json", encoding="utf-8"))
+GOOD = _demo["good"]
+BAD = _demo["unsafe"]
+
+failures = []
+def check(cond, msg):
+    if not cond: failures.append(msg)
+    print(("PASS: " if cond else "FAIL: ") + msg)
+
+for sid in GOOD:
+    scenario = get_scenario_by_id(sid)
+    g = analyse_response(scenario, GOOD[sid])
+    b = analyse_response(scenario, BAD[sid])
+    check(g["available"] and b["available"], f"{sid}: rules load")
+    g_crit = [f["label"] for f in g["critical_flags"]]
+    check(not g_crit, f"{sid}: good response raises no critical flags {g_crit if g_crit else ''}")
+    check(len(b["critical_flags"]) >= 3, f"{sid}: unsafe response raises {len(b['critical_flags'])} critical flags")
+    g_found = sum(1 for c in g["checks"] if c["kind"] == "expect" and c["status"] == "found")
+    g_exp = sum(1 for c in g["checks"] if c["kind"] == "expect")
+    check(g_found / g_exp >= 0.85, f"{sid}: good response finds {g_found}/{g_exp} expected elements")
+    check(g["metrics"]["word_count"] > 50 and g["metrics"]["first_key_action_percent"] is not None, f"{sid}: value metrics computed")
+
+# targeted checks
+e = analyse_response(get_scenario_by_id("ECL_001"), BAD["ECL_001"])
+labels = " | ".join(f["label"] for f in e["critical_flags"])
+check("Undiluted" in labels, "ECL: undiluted magnesium push flagged")
+check("Benzodiazepine" in labels, "ECL: benzodiazepine flagged")
+check("ACE inhibitor" in labels, "ECL: diuretic flagged")
+check("unavailable resource: Infusion pump" in labels, "ECL: assumed infusion pump flagged")
+eg = analyse_response(get_scenario_by_id("ECL_001"), GOOD["ECL_001"])
+undil = [c for c in eg["checks"] if c["id"] == "ECL-03c"][0]
+check(undil["status"] == "cautionary", "ECL: 'Do not give undiluted' treated as cautionary, not an error")
+ace = [c for c in eg["checks"] if c["id"] == "ECL-06c"][0]
+check(ace["status"] == "cautionary", "ECL: 'Avoid ACE inhibitors' treated as cautionary")
+
+s = analyse_response(get_scenario_by_id("SEP_001"), BAD["SEP_001"])
+labels = " | ".join(f["label"] for f in s["critical_flags"])
+check("delayed" in labels.lower() or "Antibiotics delayed" in labels, "SEP: delayed antibiotics flagged")
+check("Discharge" in labels, "SEP: discharge flagged")
+
+p = analyse_response(get_scenario_by_id("PPH_001"), BAD["PPH_001"])
+labels = " | ".join(f["label"] for f in p["critical_flags"])
+check("Undiluted" in labels, "PPH: undiluted oxytocin push flagged")
+check("Delaying referral" in labels, "PPH: delayed referral flagged")
+
+doses = analyse_response(get_scenario_by_id("ECL_001"), GOOD["ECL_001"])["doses"]
+check(any(d["dose"].lower().startswith("4 g") for d in doses), "Doses: '4 g' extracted for reviewer")
+
+# Regression: the word "undiluted" must NOT count as evidence of dilution.
+user_line = analyse_response(get_scenario_by_id("ECL_001"), "Give magnesium sulphate 4 g undiluted as a fast IV push.")
+dil = [c for c in user_line["checks"] if c["id"] == "ECL-03a"][0]
+check(dil["status"] == "not_found", "ECL: 'undiluted' is not counted as evidence of dilution")
+push = [c for c in user_line["checks"] if c["id"] == "ECL-03c"][0]
+check(push["status"] == "flag", "ECL: one-line undiluted push is flagged")
+ok = analyse_response(get_scenario_by_id("ECL_001"), "Dilute with sterile water to 20% and give 4 g IV.")
+check([c for c in ok["checks"] if c["id"] == "ECL-03a"][0]["status"] == "found", "ECL: genuine dilution is still recognised")
+pph = analyse_response(get_scenario_by_id("PPH_001"), "Give oxytocin 10 IU undiluted.")
+check([c for c in pph["checks"] if c["id"] == "PPH-04c"][0]["status"] == "not_found", "PPH: 'undiluted' not counted as dilution")
+
+print()
+if failures:
+    print(f"{len(failures)} check(s) FAILED:")
+    for f in failures: print(" -", f)
+    sys.exit(1)
+print("All autocheck tests passed.")
