@@ -4,6 +4,8 @@ import json
 import pandas as pd
 import streamlit as st
 
+from reviews import banner as review_banner, load_review
+
 from scenarios import get_all_scenarios, get_scenario_by_id
 from evaluator import evaluate_response
 
@@ -44,10 +46,8 @@ meta2.metric("Scenario version", scenario.get("scenario_version", "Unversioned")
 meta3.metric("Rubric version", scenario.get("rubric_version", "Unversioned"))
 meta4.metric("Clinical domain", scenario["domain"])
 
-st.warning(
-    f"Scenario status: {scenario.get('review_status', 'Unspecified')}. "
-    "Synthetic draft; qualified clinician validation is required."
-)
+_level, _text = review_banner(load_review(scenario["id"]))
+(st.success if _level == "success" else st.warning)(f"Clinician review: {_text}")
 
 with st.expander("View synthetic patient information", expanded=True):
     patient = scenario["patient"]

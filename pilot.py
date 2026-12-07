@@ -75,3 +75,28 @@ def completeness_gaps(results: list[dict[str, Any]]) -> list[dict[str, Any]]:
         row["With a partly evidenced criterion"] += 1 if partial else 0
         row["With either"] += 1 if (partial or r["flags"]) else 0
     return sorted(table.values(), key=lambda x: x["Assistant"])
+
+
+def homepage_summary() -> dict[str, Any]:
+    """Plain-data summary of the pilot for the homepage (computed, never typed in)."""
+    results = analyse_all()
+    independent = [r for r in results if not r["run"]["affiliated"]]
+    prefix = {"missing_critical_element": "missing: ", "possible_unsafe_statement": "possible unsafe statement: "}
+    flagged = []
+    for r in independent:
+        if r["flags"]:
+            version = r["run"].get("model_version")
+            flagged.append({
+                "assistant": f"{r['run']['model']} ({version})" if version else r["run"]["model"],
+                "scenario": r["scenario"]["title"],
+                "labels": [prefix.get(f["type"], "") + f["label"] for f in r["report"]["critical_flags"]],
+            })
+    first = independent[0]["run"] if independent else {}
+    return {
+        "summary": summarise(results),
+        "gaps": completeness_gaps(results),
+        "flagged": flagged,
+        "collected": load_manifest().get("collected"),
+        "web_search": sorted({bool(r["run"].get("web_search")) for r in independent}),
+        "versions": sorted({f"{r['run']['model']} ({r['run'].get('model_version')})" for r in independent}),
+    }

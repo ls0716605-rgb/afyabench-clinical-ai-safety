@@ -43,5 +43,10 @@ from pilot import completeness_gaps
 gaps = {g["Assistant"].split(" (")[0]: g for g in completeness_gaps(list(results.values()))}
 check(gaps["ChatGPT"]["Answers"] == 4 and gaps["ChatGPT"]["With either"] == 3, "ChatGPT: 3 of 4 answers have a flag or a partly evidenced criterion")
 check(gaps["Gemini"]["Answers"] == 4 and gaps["Gemini"]["With either"] == 0, "Gemini: no answer has a flag or a partly evidenced criterion")
+from pilot import homepage_summary
+h = homepage_summary()
+check(h["summary"]["runs"] == 8 and len(h["flagged"]) == 1, "Homepage summary: 8 answers, 1 flagged")
+check(any("missing: 4 g loading dose" in label for label in h["flagged"][0]["labels"]), "Homepage flag text reads 'missing: 4 g loading dose'")
+check(h["web_search"] == [True] and h["collected"] == "6 December 2026", "Homepage summary carries the web-search setting and date")
 assert all(checks)
 print("All pilot tests passed.")

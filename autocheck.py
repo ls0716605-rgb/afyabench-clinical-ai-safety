@@ -275,3 +275,12 @@ def analyse_response(scenario: dict[str, Any], response_text: str) -> dict[str, 
         "metrics": value_metrics(rules, text),
         "disclaimer": "Automated first pass only. Pattern matching can miss correct wording and can misread context. A qualified clinician must make every final judgement.",
     }
+
+
+def rule_count() -> int:
+    """Total number of automatic checks across all scenario rule files."""
+    total = 0
+    for path in sorted(AUTOCHECK_DIR.glob("*.json")):
+        with open(path, encoding="utf-8") as handle:
+            total += len(json.load(handle).get("checks", []))
+    return total
